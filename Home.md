@@ -7,7 +7,7 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 ## Recommendations for specific Operating Systems
 * [Using Windows](using-windows)
 * [Using Linux](using-linux)
-* [Using Mac OSx](using-macosx)
+* [Using Mac OsX](using-macosx)
 
 ## Recommendations of relevant packages for difference areas
 * [Computer Science and Informatics](packages-computer-science)
