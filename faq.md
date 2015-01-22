@@ -23,6 +23,10 @@ Please submit a feature request at the [issues page.](../issues)
 ### I get this strange error with something about "geometry"…
 This template requires the "geometry" package to be at v5.0 (dated 2010/02/12) or later!  Please check the version of your geometry package before reporting errors. The best way to overcome this problem is to update your LaTeX installation to the most recent version.
 
+### The spacing between items in my glossary is not uniform!
+Solution from http://www.latex-community.org/forum/viewtopic.php?f=5&t=17114.
+Please add "\renewcommand{\glsgroupskip}{}" before "\begin{document}".
+
 ### I've got _this other error_ that I do not know how to solve! Where can I get some help?
 You may try:
 * this wiki;
