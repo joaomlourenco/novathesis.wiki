@@ -9,6 +9,11 @@ Well… you should ask yourself if you should use Windows! ;)  Bus if you are de
 Yes!  In both cases everything should go smoothly and without major problems. There are however some pages dedicated specifically to [Linux](using-linux) and [Mac OS X.](using-macosx) :)
 
 
+## --- Bibliography issues ---
+### How to suppress “In:” in the bibliography?
+Please check http://tex.stackexchange.com/questions/10682/suppress-in-biblatex and follow the suggestion.
+
+
 ## --- Bugs and Feature Requests ---
 
 ### I found a bug in the template. What should I do?
