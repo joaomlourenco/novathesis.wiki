@@ -33,6 +33,9 @@ Solution from http://www.latex-community.org/forum/viewtopic.php?f=5&t=17114.
 Please add "\renewcommand{\glsgroupskip}{}" before "\begin{document}".   
 (*) Thanks to Luís Silva for the hint!
 
+#### How do I remove that black square/rectangle at the end of some lines/paragraphs/figures/etc…?
+The objective of that square is to inform you that that line is slightly longer than it should (sometimes is is just a couple of points, hardly detectable by eyesight). The square will not be shown if you switch the "documentclass option" option from "draft" to "final".
+
 #### I've got _this other error_ that I do not know how to solve! Where can I get some help?
 You may try:
 * this wiki;
