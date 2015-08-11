@@ -24,6 +24,8 @@ Please submit a bug report at the [issues page.](../issues)
 ### I have a request/suggestion for a new feature in the template. What should I do?
 Please submit a feature request at the [issues page.](../issues)
 
+### Can I change the name of the `template.tex` file?
+Yes. People tend to change it to `thesis.tex`.
 
 ## Dealing with errors…
 

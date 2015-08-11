@@ -44,7 +44,7 @@ renders as
 
 ### Where to start?
 
-To create beautiful, high-quality documents, you need to have installed in your machine a LaTeX distribution. This is what will convert your `.tex` files in beautiful documents. The most used LaTeX distribution for Windows is [MiKTeX](http://miktex.org). First, check if you have MiKTeX installed. If not, download it and install it.
+To create beautiful, high-quality documents, you need to have installed in your machine a LaTeX distribution. This is what will 'convert' your `.tex` files into beautiful documents. The most used LaTeX distribution for Windows is [MiKTeX](http://miktex.org). First, check if you have MiKTeX installed. If not, download it and install it.
 
 > For OS X, use [MacTeX](https://tug.org/mactex/)
 > 
