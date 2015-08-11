@@ -44,7 +44,7 @@ The objective of that square is to inform you that that line is slightly longer 
 ### I've got _this other error_ that I do not know how to solve! Where can I get some help?
 You may try:
 
-* this wiki, specifically the page of your operating system ([Windows](Using\ Windows), [Linux](Using\ Linux) or [Mac OS X.](Using\ Mac\ OS\ X))
+* this wiki, specifically the page of your operating system ([Windows](Using\ Windows), [Linux](Using\ Linux) or [Mac OS X](Using\ Mac\ OS\ X));
 * the [Google support group](https://groups.google.com/forum/#!topic/unlthesis/), preferentially if your doubts are related with this template.
 * our [Facebook group](https://www.facebook.com/groups/1592750667656273/), preferentially if your doubts are related with LaTeX itself; 
 * your friends;

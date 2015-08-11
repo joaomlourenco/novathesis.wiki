@@ -1,2 +1,2 @@
 Thanks for using this template and for contributing with your suggestions.
-Please don't send me emails directly. Post your question in the [Google support group](https://groups.google.com/forum/#!topic/unlthesis/) and you will get your answer there as well.
+Please don't send me emails directly. Post your question in the [Google support group](https://groups.google.com/forum/#!topic/unlthesis/) and you will get your answer there - perhaps even faster.
