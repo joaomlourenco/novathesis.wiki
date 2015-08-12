@@ -40,7 +40,7 @@ This program
 
 renders as
 
-![LaTeX example](https://upload.wikimedia.org/wikipedia/commons/9/9c/Latex_example.png =500x)
+![LaTeX example](https://upload.wikimedia.org/wikipedia/commons/9/9c/Latex_example.png)
 
 ### Where to start?
 
