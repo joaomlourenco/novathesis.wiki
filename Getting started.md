@@ -42,6 +42,8 @@ renders as
 
 ![LaTeX example](https://upload.wikimedia.org/wikipedia/commons/9/9c/Latex_example.png)
 
+Neat, right??? :smile:
+
 ### Where to start?
 
 To create beautiful, high-quality documents, you need to have installed in your machine a LaTeX distribution. This is what will 'convert' your `.tex` files into beautiful documents. The most used LaTeX distribution for Windows is [MiKTeX](http://miktex.org). First, check if you have MiKTeX installed. If not, download it and install it.
