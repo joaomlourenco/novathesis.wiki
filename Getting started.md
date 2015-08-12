@@ -54,8 +54,13 @@ To create beautiful, high-quality documents, you need to have installed in your 
 
 Now that you're set, you'll need an editor. Some people prefer to type their documents using simple (rather basic) editors. But there are several editors that seek to boost productivity, or simply reduce amount of effort for newcomers to be able to succesfully create documents. Among some of the most used, you have [TeXstudio](http://texstudio.sourceforge.net), [TeXmaker](http://www.xm1math.net/texmaker/) and [TeXworks](https://www.tug.org/texworks/). They are similiar, so I think it's more a matter of taste. For other advanced users, [Sublime Text](http://www.sublimetext.com) and [Vim](http://www.vim.org) are usually preferred over graphic editors.
 
-### Using unlthesis template
+### Get the `unlthesis` template up and running
+
+This is fairly simple. Having a LaTeX distribution installed in your system, you just have to open and build the main text file (`template.tex` by default). If you are using some kind of editor with a GUI, such as TeXstudio, you may need to set the file as _master_ or _root_. Usually this type of editors list the files within the folder of the project. This option usually presents itself when right-clicking in a given file.
+
+> For MacOSX and Linux users, running `latexmk -pdf template.tex` will do the trick. This command will compile your file several times so that you don't have to compile the Biblatex file on your own.
+
 
 ### Having trouble?
 
-No problem. Visit the [FAQ](FAQ) page, or the page of you operating system ([Windows](Using\ Windows), [Linux](Using\ Linux) or [Mac OS X](Using\ Mac\ OS\ X)) for further help.
+No problem. Visit the [FAQ](FAQ) page. If you don't find the answer you're looking for there, try the page of your operating system ([Windows](Using\ Windows), [Linux](Using\ Linux) or [Mac OS X](Using\ Mac\ OS\ X)) for further help.

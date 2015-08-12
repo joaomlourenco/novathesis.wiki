@@ -1,8 +1,10 @@
 # Welcome to the unlthesis wiki!
-This wiki is open to anyone willing to contribute with suggestions and recommendations to other users of the _unlthesis_ package. Please son't be shy and edit at your free will!
+This wiki is open to anyone willing to contribute with suggestions and recommendations to other users of the _**unlthesis**_ package. Please don't be shy and edit at your free will!
 
-## Frequently Asked Questions
-* [FAQ](FAQ)
+## Where to go?
+* [Getting started](Getting\ started), if you are a newcomer and you think  LaTeX is a type of rubber, spelled in a funny way. :smile:
+* [FAQ](FAQ), if you have some doubts about this project haunting you (or if you just want to learn a little bit more about it)!
+* [Troubleshoot](Troubleshoot), if you are dealing with an annoying error. 
 
 ## Recommendations for specific Operating Systems
 * [Using Windows](Using\ Windows)
