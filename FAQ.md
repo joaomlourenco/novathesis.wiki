@@ -20,8 +20,15 @@ That is part of the beauty of this template. All the documents are compliant wit
 Both! You can specify which one are you writing. In addition, you can also use this template to write dissertation proposals (both for Master's and PhD).
 
 ### I don't know LaTeX...and it seems too complex.
-LaTeX is not the boogeyman, at all! Opposed to what you might think, LaTeX is not designed nor used ony
+LaTeX is not the boogeyman, at all! Opposed to what you might think, LaTeX is not designed to nor used by computer scientists or 'computer guys'. In fact, LaTeX is broadly used in academia. It might feel hard at the begining, but all it takes is a little bit of practise.
 
+### I'd like to see the final result. Can I do it without having to install LaTeX?
+Absolutely. In the folder `Examples`, you have several documents, one per school.
+
+### To LaTeX, or not to LaTeX: LaTeX or Word?
+At first, Word might seem easier to use, which goes a long way for people who don't know LaTeX to make a decision. However, with a document so complex as a dissertation, other aspects need to be taken into account. The first one, it's the length of the document. It's well known that Word tends to fall short when dealing with large documents. That is not a problem with LaTeX. In fact, you are encouraged to split your document in several files: one per chapter. This helps to maintain your your sanity. :smile: In addition, LaTeX handles indexes automatically, like the table of contents and table of figures, so it's one less thing you have to care about. Floats, like images, are as painful to deal with as they are in Word: everything is great, until the image decides to go to a different page :smile: Then there's the obvious: you don't have to deal with formatting.
+
+**In short**, LaTeX may present itself as a challenge, but in the long run, it will be your best friend. Plus, learning LaTeX may be an investment, given that it can be useful when working in research.
 
 ### I found a bug in the template. What should I do?
 Please submit a bug report at the [issues page.](../issues)

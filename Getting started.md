@@ -2,9 +2,9 @@
 
 ### What exactly is LaTeX?
 
-LaTeX _["LAH-tek"]_ is a high-quality typesetting system; it includes features designed for the production of technical and scientific documentation. LaTeX is the de facto standard for the communication and publication of scientific documents.
+LaTeX _["LAH-tek"]_ is a high-quality typesetting system; it includes features designed for the production of technical and scientific documentation. LaTeX is the _de facto_ standard for the communication and publication of scientific documents.
 
-You use Latex to create documents for others to read. In that respect it is similar to Microsoft Word. But the similarities end there. :smile:
+You use LaTeX to create documents for others to read. In that respect it is similar to Microsoft Word. But the similarities end there. :smile:
 
 Document preparation with LaTeX typically consists of using a text editor to edit a LaTeX source file, which has the extension `.tex`, and then running the LaTeX program to convert the source file to a document interchange format such as Postscript or PDF. Once the document is in a document interchange format, it can be previewed on the screen, sent to others, printed, etc.
 
@@ -62,6 +62,7 @@ This is fairly simple. Having a LaTeX distribution installed in your system, you
 
 > For MacOSX and Linux users, running `latexmk -pdf template.tex` will do the trick. This command will compile your file several times so that you don't have to compile the Biblatex file on your own.
 
+You can start by reading the Chapter 2 and 3 of the template, which provides a great headstart to begin using LaTeX and this template. 
 
 ### Having trouble?
 
