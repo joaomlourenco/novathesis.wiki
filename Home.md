@@ -4,7 +4,8 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 ## Where to go?
 * [Getting started](Getting\ started), if you are a newcomer and you think  LaTeX is a type of rubber, spelled in a funny way. :smile:
 * [FAQ](FAQ), if you have some doubts about this project haunting you (or if you just want to learn a little bit more about it)!
-* [Troubleshoot](Troubleshoot), if you are dealing with an annoying error. 
+* [Troubleshoot](Troubleshoot), if you are dealing with an annoying error.
+* [Books](Books) about LaTeX, for beginners and experts.
 
 ## Recommendations for specific Operating Systems
 * [Using Windows](Using\ Windows)
