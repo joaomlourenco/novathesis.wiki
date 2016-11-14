@@ -17,3 +17,7 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 * [Physics](packages-computer-physics)
 * [Mathematics](packages-mathematics)
 * _Edit this page to add other areas…_
+
+## Tips and Tricks
+* [Glossaries and Acronyms](glossaries)
+* [Creating Subfigures](subfigures)
