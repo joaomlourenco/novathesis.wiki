@@ -1,4 +1,4 @@
-# Welcome to the unlthesis wiki!
+# Welcome to the NOVAthesis wiki!
 This wiki is open to anyone willing to contribute with suggestions and recommendations to other users of the _**unlthesis**_ package. Please don't be shy and edit at your free will!
 
 ## Where to go?
