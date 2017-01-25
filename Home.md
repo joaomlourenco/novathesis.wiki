@@ -1,5 +1,5 @@
 # Welcome to the NOVAthesis wiki!
-This wiki is open to anyone willing to contribute with suggestions and recommendations to other users of the _**unlthesis**_ package. Please don't be shy and edit at your free will!
+This wiki is open to anyone willing to contribute with suggestions and recommendations to other users of the _**novathesis**_ package. Please don't be shy and edit at your free will!
 
 ## Where to go?
 * [Getting started](Getting\ started), if you are a newcomer and you think  LaTeX is a type of rubber, spelled in a funny way. :smile:
