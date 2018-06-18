@@ -66,4 +66,4 @@ You can start by reading the Chapter 2 and 3 of the template, which provides a g
 
 ### Having trouble?
 
-No problem. Visit the [FAQ](FAQ) page. If you don't find the answer you're looking for there, try the page of your operating system ([Windows][Using Windows](https://github.com/joaomlourenco/novathesis/wiki/Using-Windows), [Linux](Using\ Linux) or [Mac OS X](Using\ Mac\ OS\ X)) for further help.
+No problem. Visit the [FAQ](FAQ) page. If you don't find the answer you're looking for there, try the page of your operating system ([Windows](https://github.com/joaomlourenco/novathesis/wiki/Using-Windows), [Linux](https://github.com/joaomlourenco/novathesis/wiki/Using-Linux) or [Mac OS X](https://github.com/joaomlourenco/novathesis/wiki/Using-Mac-OS-X)) for further help.
