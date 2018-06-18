@@ -1,7 +1,7 @@
 # Lots of Acronyms? How to group them by first letter?
 
 _Thanks to André Rodrigues for these instructions
-https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/unlthesis/TQnZpeqgHrQ/JUxkPouMBwAJ_
+https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/novathesis/TQnZpeqgHrQ/JUxkPouMBwAJ_
 
 
 ***
