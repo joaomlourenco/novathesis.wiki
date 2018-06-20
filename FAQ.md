@@ -4,14 +4,14 @@
 
 **Can I use this template with Windows?**
 
-Well… you should ask yourself if you should use Windows! :smirk:  But if you are definitely decided to use Windows, the answer is YES! You may use this template with Windows. Have a look at the [Windows page](Using\ Windows).
+Well… you should ask yourself if you should use Windows! :smirk:  But if you are definitely decided to use Windows, the answer is YES! You may use this template with Windows. Have a look at the [Using Windows](https://github.com/joaomlourenco/novathesis/wiki/Using-Windows) page.
 
 **Can I use this template with Linux or Mac OS X?**
 
-Yes!  In both cases everything should go smoothly and without major problems. There are however some pages dedicated specifically to [Linux](Using\ Linux) and [Mac OS X.](Using\ Mac\ OS\ X) :smile:
+Yes!  In both cases everything should go smoothly and without major problems. There are however some pages dedicated specifically to [Linux](https://github.com/joaomlourenco/novathesis/wiki/Using-Linux) and [Mac OS X.](https://github.com/joaomlourenco/novathesis/wiki/Using-Mac-OS-X) :smile:
 
 ### Is this template just for UNL thesis?
-No! Since version 2.4.1 that this project supports multiple schools. At the moment we support **FCT/UNL**, **FCSH/UNL** and **IST/UL**. We plan to add support for more schools, though. If your school is not supported, leave a feature request at the [issues page.](../issues) and keep an eye on the releases page.
+No! Since version 2.4.1 that this project supports multiple schools. At the moment we support **FCT/UNL**, **FCSH/UNL**, **ISEGI/UNL**, **IST/UL** and **FC/UL**. We plan to add support for more schools, though. If your school is not supported, leave a feature request at the [issues page.](../issues) and keep an eye on the releases page.
 
 ### My school has some requirements regarding the structure and the format of the document. How do I know if this template complies with those requirements?
 That is part of the beauty of this template. All the documents are compliant with the requirements of each of the supported schools. We leverage the formatting part from the author. After all, isn't that what LaTeX is all about? :smile:
