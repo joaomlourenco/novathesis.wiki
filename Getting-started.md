@@ -68,7 +68,7 @@ First download LaTeX for your OS:
 
 Now that you're set, you'll need an editor. Some people prefer to type their documents using simple (rather basic) editors. But there are several editors that seek to boost productivity, or simply reduce amount of effort for newcomers to be able to succesfully create documents. Among some of the most used, you have [TeXstudio](http://texstudio.sourceforge.net), [TeXmaker](http://www.xm1math.net/texmaker/) and [TeXworks](https://www.tug.org/texworks/). They are similiar, so I think it's more a matter of taste. For other advanced users, [Sublime Text](http://www.sublimetext.com) and [Vim](http://www.vim.org) are usually preferred over graphic editors.
 
-Google is your friend.  Ask google about the current trends on latex editors…
+Google is your friend.  Ask google about the current trends on latex editors… but if you're lazy, check [Wikipedia list of TeX editors](https://en.wikipedia.org/wiki/Comparison_of_TeX_editors).
 
 ### Get the `NOVAthesis` template up and running
 
