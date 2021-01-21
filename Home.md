@@ -26,7 +26,9 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 
 ## Donators
 
-Our ❤️ to those that gave something back!
+Our ❤️ to those that gave something back!  
+
+### € Donations
 
 * 2021:
   * Pedro Rechena, Filipa Carvalho
@@ -34,3 +36,21 @@ Our ❤️ to those that gave something back!
   * João Carvalho, David Romão, DisplayersereStream, António Estêvão
 * 2019:
   * Jorge Barreto, Raissa Almeida
+
+### Help with the project (patches and new features)
+* [Bruno Candeias](https://github.com/bcandeias)
+* [Catarina Gralha](https://github.com/microlina)
+* [David Semedo](https://github.com/davidfsemedo)
+* [Fábio Santos](https://github.com/fabiofdsantos)
+* [Fláveio Martins](https://github.com/flaviomartins)
+* [Guilherme Fonseca](https://github.com/GuilhermeADF)
+* [João Costa Seco](https://github.com/costaseco)
+* [João Luna](https://github.com/joao-luna-98)
+* [João Saramago](https://github.com/jsaramago)
+* [José Duate](https://github.com/jmg-duarte)
+* [_nunocalaim_](https://github.com/nunocalaim)
+* [Pedro Vieira](https://github.com/pedrovieira)
+* [_riclas_](https://github.com/riclas)
+* [_tmonteiro2344_](https://github.com/tmonteiro2344)
+
+
