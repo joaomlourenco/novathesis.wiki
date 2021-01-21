@@ -22,3 +22,15 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 ## Tips and Tricks
 * [Glossaries and Acronyms](glossaries)
 * [Creating Subfigures](subfigures)
+
+
+## Donators
+
+Our ❤️ to those that gave something back!
+
+* 2021:
+  * Pedro Rechena, Filipa Carvalho
+* 2020:
+  * João Carvalho, David Romão, DisplayersereStream, António Estêvão
+* 2019:
+  * Jorge Barreto, Raissa Almeida
