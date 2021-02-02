@@ -3,6 +3,12 @@
 _Thanks to André Rodrigues for these instructions
 https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/novathesis/TQnZpeqgHrQ/JUxkPouMBwAJ_
 
+***
+
+#### Works with:
+
+* Version 4.x?? (please confirm!)
+* Version 5.x?? (please confirm!)
 
 ***
 
