@@ -15,15 +15,10 @@ It seems to me that fixing it can be done as follows:
 ```bash
 wget http://mirrors.ctan.org/fonts/kpfonts-otf.zip
 unzip kpfonts-otf.zip
-sudo cp -r kpfonts-otf/tex/ /usr/share/texlive/texmf-dist/tex/latex/kpfonts-otf/
-sudo cp -r kpfonts-otf/doc/ /usr/share/texlive/texmf-dist/doc/fonts/kpfonts-otf
-sudo cp -r kpfonts-otf/fonts/ /usr/share/texlive/texmf-dist/fonts/kpfonts-otf/
-sudo ln -s "/usr/share/texlive/texmf-dist/fonts/kpfonts-otf" "$HOME/.fonts/OTF/kpfonts-otf"
-mkfontdir ~/.fonts/OTF
-mkfontscale ~/.fonts/OTF
-fc-cache ~/.fonts
+sudo cp -r kpfonts-otf/tex/ $(kpsewhich -var-value=TEXMFDIST)/tex/latex/kpfonts-otf/
+sudo cp -r kpfonts-otf/doc/ $(kpsewhich -var-value=TEXMFDIST)/doc/fonts/kpfonts-otf
+sudo cp -r kpfonts-otf/fonts/ $(kpsewhich -var-value=TEXMFDIST)/fonts/kpfonts-otf/
+sudo ln -s "$(kpsewhich -var-value=TEXMFDIST)/fonts/kpfonts-otf" "$HOME/.fonts/OTF/kpfonts-otf"
+sudo fc-cache -svf
 ```
-
-At least the error related to `kpfonts-otf` is gone and now a new one related to `Helvetica` appears.
-
 
