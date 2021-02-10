@@ -17,5 +17,4 @@ For macOS the decision is easier: use [MacTeX](https://www.tug.org/mactex/), the
 
 For Linux, the decision is also easy: use [TeX Live](https://www.tug.org/texlive/).  *However*, linux distributions tend to install very outdated versions of TeX Live.  I advise you to go to [TeX Live](https://www.tug.org/texlive/) site, download the web installer, and install it from there…  works smoothly and you get a very up-to-date installation of LaTeX.
 
-*If* you install latex using the web installer from the [TeX Live](https://www.tug.org/texlive/) site, then open a terminal and follow the instructions on [this other Wiki page](https://github.com/joaomlourenco/novathesis/wiki/Using-Linux)
-.
+*If* you install latex using the web installer from the [TeX Live](https://www.tug.org/texlive/) site, then open a terminal and follow the instructions in [this other Wiki page](https://github.com/joaomlourenco/novathesis/wiki/Using-Linux).
