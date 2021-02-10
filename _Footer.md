@@ -1,2 +1,2 @@
 Thanks for using this template and for contributing with your suggestions. We really appreciate it.
-If you may, please don't send us emails directly. Post your question in the [Google support group](https://groups.google.com/forum/#!topic/unlthesis/) and you will get your answer there - perhaps even faster.
+If you may, please don't send us emails directly. Post your question in the [GitHub Discussions page](https://github.com/joaomlourenco/novathesis/discussions) or the Facebook Group (https://www.facebook.com/groups/novathesis) and you will get your answer there — perhaps even faster.
