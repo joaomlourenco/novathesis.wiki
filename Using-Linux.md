@@ -20,7 +20,8 @@ sudo cp -r kpfonts-otf/fonts/ /usr/share/texlive/texmf-dist/fonts/kpfonts-otf/
 sudo ln -s "/usr/share/texlive/texmf-dist/fonts/kpfonts-otf" "$HOME/.fonts/OTF/kpfonts-otf"
 mkfontdir ~/.fonts/OTF
 mkfontscale ~/.fonts/OTF
-fc-cache ~/.fonts```
+fc-cache ~/.fonts
+```
 
 At least the error related to `kpfonts-otf` is gone and now a new one related to `Helvetica` appears.
 
