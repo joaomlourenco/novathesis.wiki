@@ -39,6 +39,7 @@ Our ❤️ to those that gave something back!
 
 ### Help with the project (patches and new features)
 * [Bruno Candeias](https://github.com/bcandeias)
+* [Bruno Pereira](https://github.com/b-pereira)
 * [Catarina Gralha](https://github.com/microlina)
 * [David Semedo](https://github.com/davidfsemedo)
 * [Fábio Santos](https://github.com/fabiofdsantos)
