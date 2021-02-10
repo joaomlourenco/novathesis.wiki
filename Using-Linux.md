@@ -12,7 +12,7 @@ https://packages.ubuntu.com/focal/all/texlive-fonts-extra/filelist
 
 It seems to me that fixing it can be done as follows:
 
-```
+```bash
 wget http://mirrors.ctan.org/fonts/kpfonts-otf.zip
 unzip kpfonts-otf.zip
 sudo cp -r kpfonts-otf/tex/ /usr/share/texlive/texmf-dist/tex/latex/kpfonts-otf/
