@@ -1,0 +1,18 @@
+# About
+This page will give you some basic instructions on how to install LaTeX in your computer.  Please note that we are assuming you are familiar with the installation of software and, thus, these instructions are not detailed.  
+
+If you need more detailed (and better crafted) instructions, please [look elsewhere](https://www.latex-project.org/get/).
+
+## Windows
+
+There are two main distributions of LaTeX for Windows: [MikTeX](https://miktex.org/) and [TeX Live](https://www.tug.org/texlive/).  MikTeX is probably the most popular distribution for Windows.  I (João Lourenço) have had some less pleasant experiences with MikTeX and I tend to favor TeX Live.  
+
+Which version should you use?  Wither will work.  Search for "MikTeX vs TexLive" you'll find lots of comparisons, read a bit about both distributions and then make an informed decision.
+
+## macOS
+
+For macOS the decision is easier: use [MacTeX](https://www.tug.org/mactex/), the macOS version of TeX Live.  You may opt for the _full distribution_ (+4 GBytes) or a _minimal distribution_.  Unless you have strong disk space limitations, for for the full distribution.
+
+## Linux
+
+For Linux, the decision is also easy: use [TeX Live](https://www.tug.org/texlive/).  *However*, linux distributions tend to install very outdated versions of TeX Live.  I advise you to go to [TeX Live](https://www.tug.org/texlive/) site, download the web installer, and install it from there…  works smoothly and you get a very up-to-date installation of LaTeX.
