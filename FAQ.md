@@ -1,5 +1,13 @@
 # Frequently Asked Questions
 
+## How to convert my thesis from version 4.x to version 5.x?
+
+1. Download the latest version of the template (5.x)
+1. Replace the folder “novathesis-files” (from v4.x) by the folder “NOVAthesisFiles” (v5.x)
+2. Replace the file “novathesis.cls” (from v4.x) with the new one from v5.x
+3. **Copy the relevant contents** from “template.tex” (v4.x) the new one from v5.x
+4. There are some minor changes in the files “quote.tex”, “acknowledgments.tex”, “dedicatory.tex”, “abstract-*.tex”… which means you must **selectively copy the contents** from those files in v4.x to the corresponding files in v5.x
+
 ### Will this work in my computer?
 
 **Can I use this template with Windows?**
