@@ -23,7 +23,7 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 ## Tips and Tricks
 * [Glossaries and Acronyms](glossaries)
 * [Creating Subfigures](subfigures)
-
+* [Inserting code listings](code-listings)
 
 ## Donators
 
