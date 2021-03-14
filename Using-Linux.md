@@ -1,6 +1,13 @@
 # NOVAthesis and Linux
 
+## Update your TeX-Live distribution
 
+Tex-Live distributions are outdated in most (if not all) of the Linux distributions.  
+
+Iy is strongly advised to:
+
+1. Remove the tex-live packages instaled with your Linux distribution
+2. Install TeX-Live from their site with the “[netinstall](http://tug.org/texlive/acquire-netinstall.html)” script.
 
 
 ## Tips and Tricks for Linux
