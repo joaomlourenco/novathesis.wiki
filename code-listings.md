@@ -55,5 +55,9 @@ The [listings package](https://www.ctan.org/pkg/listings) ®memebr to ) creates 
 }
 
 \begin{lstlisting}[language=C]
+#include <stdio.h>
+int main() {
+    printf ("hello world\n");
+}
 \end{lstlisting}
 ```
