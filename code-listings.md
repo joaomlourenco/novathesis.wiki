@@ -1,7 +1,5 @@
 # Insert code listings
 
-There are multiple ways to insert code listings
-
 ## Using the native “verbatim” environment
 
 This is the LaTeX _native_ method for inserting code listings. It typesets the contents _as is_ using a typewriter-like font.  But dones not provide any type of fontification.
@@ -63,7 +61,7 @@ int main() {
 
 ## The “minted” package
 
-The [“minted” package](https://ctan.org/pkg/minted) uses Pygments for highlighting the code which supports just about any language you can think of. There is a good tutorial for the use of _minted_ in the [Overleaf docuemntation pages](https://www.overleaf.com/learn/latex/Code_Highlighting_with_minted).
+The [“minted” package](https://ctan.org/pkg/minted) uses Pygments for highlighting the code which supports just about any language you can think of. There is a good tutorial for the use of _minted_ in the [Overleaf documentation pages](https://www.overleaf.com/learn/latex/Code_Highlighting_with_minted).
 
 **NOTE: if you use “minted” you must invoke LaTeX with the -shell-escape flag!**
 
