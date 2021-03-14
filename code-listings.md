@@ -65,6 +65,8 @@ int main() {
 
 The [“minted” package](https://ctan.org/pkg/minted) uses Pygments for highlighting the code which supports just about any language you can think of. There is a good tutorial for the use of _minted_ in the [Overleaf docuemntation pages](https://www.overleaf.com/learn/latex/Code_Highlighting_with_minted).
 
+**NOTE: if you use “minted” you must invoke LaTeX with the -shell-escape flag!**
+
 ```latex
 \usepackage{minted}
 ...
