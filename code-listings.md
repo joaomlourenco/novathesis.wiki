@@ -6,7 +6,6 @@ There are multiple ways to insert code listings
 
 This is the LaTeX _native_ method for inserting code listings. It typesets the contents _as is_ using a typewriter-like font.  But dones not provide any type of fontification.
 
-#### Example:
 ```latex
 \begin{verbatim}
 #include <stdio.h>
@@ -16,7 +15,7 @@ int main() {
 \end{verbatim}
 ```
 
-## Using the extended verbatim emvironemnt
+## Using the extended verbatim environemnt
 
 The [package “verbatim”](https://www.ctan.org/pkg/verbatim) extended the native verbatim evironemnt with some new features, including the command `\verbatiminput{finalename}` that icludes the contents of a file as a verbatim environment.
 
@@ -53,7 +52,7 @@ The [listings package](https://www.ctan.org/pkg/listings) ®memebr to ) creates 
       {ç}{{\c c}}1 {Ç}{{\c C}}1 {ø}{{\o}}1 {å}{{\r a}}1 {Å}{{\r A}}1
       {€}{{\EUR}}1 {£}{{\pounds}}1
 }
-
+...
 \begin{lstlisting}[language=C]
 #include <stdio.h>
 int main() {
@@ -61,3 +60,19 @@ int main() {
 }
 \end{lstlisting}
 ```
+
+## The “minted” package
+
+The [“minted” package](https://ctan.org/pkg/minted) uses Pygments for highlighting the code which supports just about any language you can think of. There is a good tutorial for the use of _minted_ in the [Overleaf docuemntation pages](https://www.overleaf.com/learn/latex/Code_Highlighting_with_minted).
+
+```latex
+\usepackage{minted}
+...
+\begin{minted}{C}
+#include <stdio.h>
+int main() {
+    printf ("hello world\n");
+}
+\end{minted}
+```
+
