@@ -9,6 +9,8 @@ Iy is strongly advised to:
 1. Remove the tex-live packages instaled with your Linux distribution
 2. Install TeX-Live from their site with the “[netinstall](http://tug.org/texlive/acquire-netinstall.html)” script.
 
+[Check this video](https://www.youtube.com/watch?v=nXByzIFIKmk) illustrating instalation of TeX Live in Ubuntu 18.
+
 
 ## Tips and Tricks for Linux
 
