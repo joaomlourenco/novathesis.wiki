@@ -8,6 +8,7 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 * [Tips & Tricks](tipsntricks), answering questions of type “_How dow I do X_”?
 * [Troubleshoot](Troubleshoot), if you are dealing with an annoying error.
 * [Books](Books) and other resources about LaTeX, for beginners and experts.
+* [WHat's new in the latest version](whats-new-in-the-latest-version)
 * [Upgrading NOVAthesis](upgrading-novathesis) from v4.x or v5.x to v6.x
 
 ## Recommendations for specific Operating Systems
