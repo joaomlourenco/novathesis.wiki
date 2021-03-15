@@ -22,11 +22,6 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 * [Mathematics](packages-mathematics)
 * _Edit this page to add other areas…_
 
-## Tips and Tricks
-* [Glossaries and Acronyms](glossaries)
-* [Creating Subfigures](subfigures)
-* [Inserting code listings](code-listings)
-
 ## Donators
 
 Our ❤️ to those that gave something back!  
