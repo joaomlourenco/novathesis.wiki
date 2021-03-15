@@ -1,5 +1,6 @@
 
-* [Glossaries and Acronyms](glossaries)
+* Glossaries and Acronyms
+  * [Grouping acronyms by the first letter](glossaries)
 * [Inserting code listings](code-listings)
 * Bibliography
   * [How to have a bibliography per chapter](bib-per-chapter)
