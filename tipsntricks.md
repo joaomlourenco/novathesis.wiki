@@ -1,7 +1,6 @@
 
 * Glossaries and Acronyms
   * [Grouping acronyms by the first letter](glossaries-grouping-by-first-letter)
-* [Inserting code listings](code-listings)
 * Bibliography
   * [How to have a bibliography per chapter](bib-per-chapter)
 * Figures and graphics
@@ -11,3 +10,4 @@
 * Mathematics
 * Language support
   * [Renaming _X_ to _Y_](babel-renaming), e.g., renaming “_List of Symbols_” to “_List of Icons_”
+* [Inserting code listings](code-listings)
