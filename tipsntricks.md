@@ -9,5 +9,6 @@
   * [making one table column use the remainder of the space of the text width](tabularx)
 * Mathematics
 * Language support
+  * [hyphenation](hyphenation-pt) in portuguese
   * [Renaming _X_ to _Y_](babel-renaming), e.g., renaming “_List of Symbols_” to “_List of Icons_”
 * [Inserting code listings](code-listings)
