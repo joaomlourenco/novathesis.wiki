@@ -13,6 +13,8 @@
 
 ## How to convert from v4.x to v6.x
 
+**Please follow these instructions carefully!**
+
 1. Download the latest version of the template (v6.x)
 2. Replace these files in the folder “`Chapters`” (v6.x) with yours (v4.x): 
 		“`chapter*.tex`”, “`appendix*.tex`”, “`annex*.tex`”, “`acronyms.tex`”, “`glossary.tex`”, and “`symbols.tex`”
