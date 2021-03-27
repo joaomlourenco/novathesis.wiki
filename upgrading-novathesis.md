@@ -22,4 +22,4 @@
 4. Copy your bibliography files (v4.x) into the “`Bibliography`” folder (v6.x)
 4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`teamplate.tex`” (v4.x)
 
-If after you follow these steps carefully, you still have some “_compilation_” problem, let me know either here in GitHub in the [“discussions” page](https://github.com/joaomlourenco/novathesis/discussions), or in the [Facebook group](https://www.facebook.com/groups/novathesis).
+If after following these steps carefully you still have some “_compilation_” problem, let me know either here in GitHub in the [“discussions” page](https://github.com/joaomlourenco/novathesis/discussions), or in the [Facebook group](https://www.facebook.com/groups/novathesis).
