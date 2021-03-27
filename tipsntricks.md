@@ -1,8 +1,8 @@
 
 * Glossaries and Acronyms
-  * Have a look at the [Biblatex Cheat Sheet](http://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf)
   * [Grouping acronyms by the first letter](glossaries-grouping-by-first-letter)
 * Bibliography
+  * Have a look at the [Biblatex Cheat Sheet](http://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf)
   * [How to have a bibliography per chapter](bib-per-chapter)
 * Figures and graphics
   * [Creating Subfigures](subfigures)
