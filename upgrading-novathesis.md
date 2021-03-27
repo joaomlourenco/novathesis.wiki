@@ -1,6 +1,16 @@
-# Converting from older version to v6.x
+# What's new in NOVAthesis v6.x?
 
-## How to convert from v5.X TO v6.X
+* A new organization for the customization of the template. 
+  * Now the file "template.tex" is out of limits 😊and all the confuguration/customization is done in the files in the folder “Config”.
+  * The main contents are still in the folder “Chapters”.
+* Faster processing time (noticeable with a SSD disk and a small document).
+  * Probably less noticeable with larger documents and/or slower disks.
+* Support for the new FCT-NOVA covers.  
+  * The new covers are not there yet, but once they become official, it will be trivial to "update" to use the new covers.
+
+See below for some basic instruction in the wiki on how to upgrade from both v4.x and v5.x to v6.x.  Have a look at the instructions and try to upgrade following them carefully.  Please post your problems and difficulties — always referring your current version — and, if you have a solutoin, go and edit/update the wiki yourself with the problem and solution (that would be very very nice).
+
+# How to convert from v5.X TO v6.X
 
 **Please follow these instructions carefully!**
 
@@ -11,7 +21,7 @@
 
 
 
-## How to convert from v4.x to v6.x
+# How to convert from v4.x to v6.x
 
 **Please follow these instructions carefully!**
 
