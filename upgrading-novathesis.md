@@ -32,4 +32,19 @@ See below for some basic instruction in the wiki on how to upgrade from both v4.
 4. Copy your bibliography files (v4.x) into the “`Bibliography`” folder (v6.x)
 4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`teamplate.tex`” (v4.x)
 
+
+# How to convert from v6.X to a more recent v6.X
+
+**Please follow these instructions carefully!**
+
+Let's say _A is your current version_, and _B is the newest version_.
+
+1. Download the latest version of the template (v6.x) — version B
+2. Replace the folders “`Bibliography`”, “`Chapters`”, and  “`Config`” (in B) with your current versions (from A).
+
+You are done!  😊
+
+
+# Help and support
+
 If after following these steps carefully you still have some “_compilation_” problem, let me know either here in GitHub in the [“discussions” page](https://github.com/joaomlourenco/novathesis/discussions), or in the [Facebook group](https://www.facebook.com/groups/novathesis).
