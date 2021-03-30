@@ -10,27 +10,34 @@
 
 See below for some basic instruction in the wiki on how to upgrade from both v4.x and v5.x to v6.x.  Have a look at the instructions and try to upgrade following them carefully.  Please post your problems and difficulties — always referring your current version — and, if you have a solutoin, go and edit/update the wiki yourself with the problem and solution (that would be very very nice).
 
-# How to convert from v5.X TO v6.X
-
-**Please follow these instructions carefully!**
-
-1. Download the latest version of the template (v6.x)
-2. Replace the folder “`Chapters`” (v6.x) with yours (v5.x)
-3. Copy your bibliography files (v5.x) into the “`Bibliography`” folder (v6.x)
-4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`teamplate.tex`” (v5.x)
-
 
 
 # How to convert from v4.x to v6.x
 
 **Please follow these instructions carefully!**
 
-1. Download the latest version of the template (v6.x)
-2. Replace these files in the folder “`Chapters`” (v6.x) with yours (v4.x): 
-		“`chapter*.tex`”, “`appendix*.tex`”, “`annex*.tex`”, “`acronyms.tex`”, “`glossary.tex`”, and “`symbols.tex`”
-3. DO NOT replace the other files.  For the files “`abstract-*.tex`”, “`acknowledgments.tex`”, “`dedicatory.tex`”, and "`quote.tex`", you **must copy-in** the relevant text from the original (v4.x) file to the new file (v6.x)
+This is a rather complex and difficult upgrade and a few things can become problematic.  Please remember ot keep an extra copy of your original (v4.x) version in a safe place.
+
+1. Download the latest version of the template (v6.x).
+2. Replace these (and only these) files in the folder “`Chapters`” (v6.x) with yours (v4.x): 
+		“`chapter*.tex`”, “`appendix*.tex`”, “`annex*.tex`”, “`acronyms.tex`”, “`glossary.tex`”, and “`symbols.tex`”.  DO NOT replace the other files.
+3. For the remainder of the files in your “`Chapters`” (v4.x) folder, namely “`abstract-*.tex`”, “`acknowledgments.tex`”, “`dedicatory.tex`”, and "`quote.tex`", you **must copy-in** your text from the original (v4.x) file to the new file (v6.x).  Please note that you must copy in your text, not the macros and other stuff that was there from the begining.  Lots of things can go wrong here… be very very careful!
 4. Copy your bibliography files (v4.x) into the “`Bibliography`” folder (v6.x)
-4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`teamplate.tex`” (v4.x)
+4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`teamplate.tex`” (v5.x).  If you leave the configuration files in their default values (evrything is commented) it will generate a PhD thesis cover for FCT-NOVA.
+
+
+
+
+# How to convert from v5.X TO v6.X
+
+**Please follow these instructions carefully!**
+
+1. Download the latest version of the template (v6.x)
+2. Replace the folder “`Chapters`” (v6.x) with yours (v5.x)
+3. Copy your bibliography files “`*.bib`” (v5.x) into the “`Bibliography`” folder (v6.x)
+4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`teamplate.tex`” (v5.x).  If you leave the configuration files in their default values (evrything is commented) it will generate a PhD thesis cover for FCT-NOVA.
+
+
 
 
 # How to convert from v6.X to a more recent v6.X
