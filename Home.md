@@ -17,9 +17,6 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 * [Using Linux](https://github.com/joaomlourenco/novathesis/wiki/Using-Linux)
 * [Using Mac OS X](https://github.com/joaomlourenco/novathesis/wiki/Using-Mac-OS-X)
 
-## Recommendations for specific Shools
-* [University of Minho](recommendations-uminho)
-
 ## Recommendations of relevant packages for difference areas
 * [Computer Science and Informatics](packages-computer-science)
 * [Physics](packages-computer-physics)
