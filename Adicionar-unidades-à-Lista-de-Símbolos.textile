@@ -1,0 +1,13 @@
+%%%%%%%%%%%%%%%%%%%% ADD UNITS TO THE LIST OF SYMBOLS %%%%%%%%%%%%%%%%%%%%
+
+%%%% Additional packages area %%%%
+
+\usepackage{siunitx}
+\setglossarystyle{altlong4col}
+%\setlength{\glsdescwidth}{0.85\linewidth} %Não obrigatório - variar a largura da descrição
+
+
+%%%%% Symbols file %%%%%
+
+\glsxtrnewsymbol[  description={Massa},    symbol={  [\si{kg}]  }  ]     {m}     {\ensuremath{m}}
+
