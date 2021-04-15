@@ -23,7 +23,7 @@ This is a rather complex and difficult upgrade and a few things can become probl
 		“`chapter*.tex`”, “`appendix*.tex`”, “`annex*.tex`”, “`acronyms.tex`”, “`glossary.tex`”, and “`symbols.tex`”.  DO NOT replace the other files.
 3. For the remainder of the files in your “`Chapters`” (v4.x) folder, namely “`abstract-*.tex`”, “`acknowledgments.tex`”, “`dedicatory.tex`”, and "`quote.tex`", you **must copy-in** your text from the original (v4.x) file to the new file (v6.x).  Please note that you must copy in your text, not the macros and other stuff that was there from the begining.  Lots of things can go wrong here… be very very careful!
 4. Copy your bibliography files (v4.x) into the “`Bibliography`” folder (v6.x)
-4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`teamplate.tex`” (v5.x).  If you leave the configuration files in their default values (evrything is commented) it will generate a PhD thesis cover for FCT-NOVA.
+4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`template.tex`” (v5.x).  If you leave the configuration files in their default values (everything is commented) it will generate a PhD thesis cover for FCT-NOVA.
 
 
 
