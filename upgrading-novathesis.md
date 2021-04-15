@@ -35,7 +35,7 @@ This is a rather complex and difficult upgrade and a few things can become probl
 1. Download the latest version of the template (v6.x)
 2. Replace the folder “`Chapters`” (v6.x) with yours (v5.x)
 3. Copy your bibliography files “`*.bib`” (v5.x) into the “`Bibliography`” folder (v6.x)
-4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`teamplate.tex`” (v5.x).  If you leave the configuration files in their default values (evrything is commented) it will generate a PhD thesis cover for FCT-NOVA.
+4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`template.tex`” (v5.x).  If you leave the configuration files in their default values (evrything is commented) it will generate a PhD thesis cover for FCT-NOVA.
 
 
 
