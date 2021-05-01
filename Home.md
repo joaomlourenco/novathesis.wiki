@@ -12,6 +12,9 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 * [Main changes](whats-new-in-the-latest-version) in the latest version (v6.x).
 * [Upgrading](upgrading-novathesis) from NOVAthesis v4.x or v5.x to NOVAthesis v6.x
 
+## Learning LaTeX
+* [Overleaf LaTeX tutorial](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
+
 ## Recommendations for specific Operating Systems
 * [Using Windows](https://github.com/joaomlourenco/novathesis/wiki/Using-Windows)
 * [Using Linux](https://github.com/joaomlourenco/novathesis/wiki/Using-Linux)
