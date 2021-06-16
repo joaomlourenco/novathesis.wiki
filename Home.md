@@ -2,15 +2,14 @@
 This wiki is open to anyone willing to contribute with suggestions and recommendations to other users of the _**novathesis**_ package. Please don't be shy and edit at your free will!
 
 ## Where to go?
-* [Getting Started](https://github.com/joaomlourenco/novathesis/wiki/Getting-started), if you are a newcomer and you think  LaTeX is a type of rubber, spelled in a funny way. :smile:
+* [Getting Started](Getting-started), if you are a newcomer and you think  LaTeX is a type of rubber, spelled in a funny way. :smile:
 * [Installing LaTeX](installing-latex) in your computer.
-* [Upgrading NOVAthesis](https://github.com/joaomlourenco/novathesis/wiki/upgrading-novathesis) from v4.x or v5.x to v6.x.
 * [FAQ](FAQ), if you have some doubts about this project haunting you (or if you just want to learn a little bit more about it)!
 * [Tips & Tricks](tipsntricks), answering questions of type “_How dow I do X?_” that are not in the FAQ.
 * [Troubleshoot](Troubleshoot), if you are dealing with an annoying error.
 * [Books](Books) and other resources about LaTeX, for beginners and experts.
 * [Main changes](whats-new-in-the-latest-version) in the latest version (v6.x).
-* [Upgrading](upgrading-novathesis) from NOVAthesis v4.x or v5.x to NOVAthesis v6.x
+* [Upgrading](upgrading-novathesis) from v4.x or v5.x to v6.x.
 
 ## Learning LaTeX
 * [Overleaf LaTeX tutorial](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
