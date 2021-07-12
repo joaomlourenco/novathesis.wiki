@@ -13,8 +13,7 @@ Create the Folder "NOVAthesisFiles/FontStyles/**Fonts**/" and upload the ttf fil
 Open the template, goto the overleaf menu and change compiler to XeLaTeX
 
 If you want tp disabel warning like
-"You have requested package 'NOVAthesisFiles/glossary-xltabular', but the package provides 'glossary-xltabular'."
-
+"_You have requested package 'NOVAthesisFiles/glossary-xltabular', but the package provides 'glossary-xltabular'._"  
 Edit "novathesis.cls" and after "SOME ESSENTIAL PACKAGES" add:  
 \usepackage{silence}  
 \WarningFilter{latex}{You have requested package}  
