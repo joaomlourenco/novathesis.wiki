@@ -6,8 +6,17 @@ Instantiating for UMinho Escola de Engenharia on Overleaf
 \ntsetup{school=uminho/ee}
 
 2 - Setup NewsGotT font
-Download from: [https://github.com/joaomlourenco/novathesis-extras/raw/main/Fonts/NewsGotT.zip](https://github.com/joaomlourenco/novathesis-extras/raw/main/Fonts/NewsGotT.zip)
+Download from: [https://github.com/joaomlourenco/novathesis-extras/raw/main/Fonts/NewsGotT.zip](https://github.com/joaomlourenco/novathesis-extras/raw/main/Fonts/NewsGotT.zip)  
 Create the Folder "NOVAthesisFiles/FontStyles/**Fonts**/" and upload the ttf files there.
 
 3 - Change the compiler to XeLaTeX
 Open the template, goto the overleaf menu and change compiler to XeLaTeX
+
+If you want tp disabel warning like
+"You have requested package 'NOVAthesisFiles/glossary-xltabular', but the package provides 'glossary-xltabular'."
+
+Edit "novathesis.cls" and after "SOME ESSENTIAL PACKAGES" add:  
+\usepackage{silence}  
+\WarningFilter{latex}{You have requested package}  
+
+
