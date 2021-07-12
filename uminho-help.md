@@ -2,7 +2,7 @@ Instantiating for UMinho Escola de Engenharia on Overleaf
 
 0 - Upload the template to your overlaf account (the zip template)
 
-1 - In "Config/1_novathesis.tex" add/uncomment
+1 - In "Config/1_novathesis.tex" add/uncomment  
 \ntsetup{school=uminho/ee}
 
 2 - Setup **NewsGotT font**
