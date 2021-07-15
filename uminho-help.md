@@ -1,5 +1,5 @@
 # Steps
-The NOVAthesis template has support for all the schools of the University of Minho, and has all the customization needed for every School. In future editions of this wiki, images will be added for more clarity.
+The NOVAthesis template has support for all the schools of the University of Minho and has all the customization needed for every School. In future editions of this wiki, images will be added for more clarity.
 
 **As a rule of thumb, you first should download the ZIP file and try a first compilation _without changing anything at all_.** Note that, in a local installation, you might have to install extra packages. In Overleaf, you can **just upload the ZIP file** and try a first compilation, just to check if everything is OK.
 
@@ -18,7 +18,7 @@ The NOVAthesis template has support for all the schools of the University of Min
 ```
 Then, **you copy the _TrueType_ (`ttf`) files to the `Fonts` folder**.
 
-**Fourthly**, given that the font files are proprietary, you ahve to use either _XeLaTeX_ or _LuaLaTeX_ compiler. **DO NOT USE `pdfLatex` COMPILER/ENGINE TO COMPILE THE DOCUMENT**. It will give an error. **AND IF YOU DO, BY MISTAKE THE `n015002t.ttf`, `n015003t.ttf` AND `n015006t.tff` NAMES WILL APPEAR IN THE FIRST 3 ERROR MESSAGES OR AT LEAST THE FIRST ONES. _THE BETTER WAY IS TO CHECK IF THE FILE NAMES APPEAR IN THE ERROR_**. Then, after you accidentally compiled with `pdfLatex`, you should change the engine/compiler to _XeLaTeX_ or _LuaLaTeX_. 
+**Fourthly**, given that the font files are proprietary, you have to use either _XeLaTeX_ or _LuaLaTeX_ compiler. **DO NOT USE `pdfLatex` COMPILER/ENGINE TO COMPILE THE DOCUMENT**. It will give an error. **AND IF YOU DO, BY MISTAKE THE `n015002t.ttf`, `n015003t.ttf` AND `n015006t.tff` NAMES WILL APPEAR IN THE FIRST 3 ERROR MESSAGES OR AT LEAST THE FIRST ONES. _THE BETTER WAY IS TO CHECK IF THE FILE NAMES APPEAR IN THE ERROR_**. Then, after you accidentally compiled with `pdfLatex`, you should change the engine/compiler to _XeLaTeX_ or _LuaLaTeX_. 
 
 
 
@@ -41,7 +41,7 @@ This line is commented. For the School of Engineering just uncomment it. For the
 - `uminho/ilch` - Institute of Arts and Humanities. **Note that _Law No. 108/88, of September 24 (Law of University Autonomy)_ change institute denomination to _School of Arts and Humanities (ELACH)_** THIS IS TO BE CORRECTED. 
 - `uminho/i3b` -  Institute on Biomaterials, Biodegradables and Biomimetics
 
-Now **you must change the copyright statement**. Search for the line below, uncomment and cutomize it. (Note that the commented line has this default swapped `sa` and `nc` correct order, at the time of this wiki edition. The correct default is as it is below).
+Now **you must change the copyright statement**. Search for the line below, uncomment and customize it. (Note that the commented line has this default swapped `sa` and `nc` correct order, at the time of this wiki edition. The correct default is as it is below).
 ```
 \ntsetup{copyrightmodifier=by-nc-sa}
 ```
@@ -56,7 +56,7 @@ The above is the default. The other options are, as described in the [Order RT-3
 **Now you can compile the document again, and everything should be OK**. The following steps are to change the type of document (PhD or MSc), and the English and the Portuguese titles, and so on. This configuration can be found in the `Config` folder from the 2_*.tex file onwards.
 
 # One last remark
-In overleaf **Warnings** (in orange) can be ignored. Underfull and Overfull box warnings (in blue) can also be ignored, but there are some caveats: to put it simply, something in your document crosses the boundaries of a box or has to be stretched too much to fit that box.  Usually can be ignored, if the final result of the document pleases you. Sometimes you have to address the issue, like it is something that has stepped out of the margin (something in a typewriter font, like URLs, or too many words with slashes (one/two/three/four) or a table is too big, etc.. **BUT DON'T WORRY** they are not errors, it's just a way that TeX to say that something “doesn't fit nicely”. For more on this, check [Understanding underfull and overfull box warnings](https://www.overleaf.com/learn/how-to/Understanding_underfull_and_overfull_box_warnings) and [Overfull/Underfull \hbox warnings when compiling the document](https://tex.stackexchange.com/questions/69759/overfull-underfull-hbox-warnings-when-compiling-the-document). Also, **as a rule of thumb, you shouldn't try to silence warnings**, because sometimes you can fix them instead of ignoring them. The example warning, that happens with this template:
+In overleaf **Warnings** (in orange) can be ignored. **Underfull** and **Overfull** box warnings (in blue) can also be ignored, but there are some caveats: to put it simply, something in your document crosses the boundaries of a box or has to be stretched too much to fit that box.  Usually can be ignored, if the final result of the document pleases you. Sometimes you have to address the issue, like it is something that has stepped out of the margin (something in a typewriter font, like URLs, or too many words with slashes (one/two/three/four) or a table is too big, etc.. **BUT DON'T WORRY** they are not errors, it's just a way that TeX to say that something “doesn't fit nicely”. For more on this, check [Understanding underfull and overfull box warnings](https://www.overleaf.com/learn/how-to/Understanding_underfull_and_overfull_box_warnings) and [Overfull/Underfull \hbox warnings when compiling the document](https://tex.stackexchange.com/questions/69759/overfull-underfull-hbox-warnings-when-compiling-the-document). Also, **as a rule of thumb, you shouldn't try to silence warnings**, because sometimes you can fix them instead of ignoring them. The example warning, that happens with this template:
 
 > You have requested package 'NOVAthesisFiles/glossary-xltabular', but the package provides 'glossary-xltabular'.
 
@@ -68,6 +68,6 @@ For that in the file `Config/7_packages.tex` add the following lines:
 \usepackage{silence}  
 \WarningFilter{latex}{You have requested package}
 ```
-**HOWEVER, THIS IS ILL-ADVISED. USE IT AT YOUR OWN RISK** .
+**HOWEVER, THIS IS ILL-ADVISED. USE IT AT YOUR OWN RISK**.
 
 
