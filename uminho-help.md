@@ -18,7 +18,7 @@ The NOVAthesis template has support for all the schools of the University of Min
 ```
 Then, **you copy the _TrueType_ (`ttf`) files to the `Fonts` folder**.
 
-**Fourthly**, given that the font files are proprietary, you have to use either _XeLaTeX_ or _LuaLaTeX_ compiler. **DO NOT USE `pdfLatex` COMPILER/ENGINE TO COMPILE THE DOCUMENT**. It will give an error. **AND IF YOU DO, BY MISTAKE THE `n015002t.ttf`, `n015003t.ttf` AND `n015006t.tff` NAMES WILL APPEAR IN THE FIRST 3 ERROR MESSAGES OR AT LEAST THE FIRST ONES. _THE BETTER WAY IS TO CHECK IF THE FILE NAMES APPEAR IN THE ERROR_**. Then, after you accidentally compiled with `pdfLatex`, you should change the engine/compiler to _XeLaTeX_ or _LuaLaTeX_. 
+**Fourthly**, given that the font files are proprietary, you have to use either _XeLaTeX_ or _LuaLaTeX_ compiler. **DO NOT USE `pdfLatex` COMPILER/ENGINE TO COMPILE THE DOCUMENT**. It will give an error. **AND IF YOU DO, BY MISTAKE, THE `n015002t.ttf`, `n015003t.ttf` AND `n015006t.tff` NAMES WILL APPEAR IN THE FIRST 3 ERROR MESSAGES OR AT LEAST THE FIRST ONES. _THE BETTER WAY IS TO CHECK IF THE FILE NAMES APPEAR IN THE ERROR_**. Then, after you accidentally compiled with `pdfLatex`, you should change the engine/compiler to _XeLaTeX_ or _LuaLaTeX_. 
 
 
 
