@@ -16,7 +16,7 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 
 ## Recommendations for specific Universities/Schools
 * [NOVA School of Science and Technology](nova-fct-help)
-* [Universidade do Minho](uminho-help)
+* [Universidade do Minho](Uminho-Configuration)
 
 ## Recommendations for specific Operating Systems
 * [Using Windows](https://github.com/joaomlourenco/novathesis/wiki/Using-Windows)
