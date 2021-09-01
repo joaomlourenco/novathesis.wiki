@@ -1,9 +1,7 @@
-:construction: Under construction :construction:
-
 # Texpad
 [Texpad](https://www.texpad.com/) is a [proprietary](https://en.wikipedia.org/wiki/Proprietary_software) paid LaTeX editor. Even though it is fully compatible with NOVAthesis, some setup is required.
 
-## Using NOVAthesis with texpad
+## Using NOVAthesis with Texpad
 1. Download the latest version of NOVAthesis, either by downloading and unzipping the source code, or using git.
 2. Open Texpad and select "Open a local file or project", navigate to the NOVAthesis template folder and open the `template.tex` file.
 3. On the left bar, click on the "subfiles" tab, you will notice that the config files are there, but the chapter files are missing, so follow the next steps to add them.
