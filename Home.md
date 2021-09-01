@@ -21,7 +21,7 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 ## Recommendations for specific Operating Systems
 * [Using Windows](https://github.com/joaomlourenco/novathesis/wiki/Using-Windows)
 * [Using Linux](https://github.com/joaomlourenco/novathesis/wiki/Using-Linux)
-* [Using Mac OS X](https://github.com/joaomlourenco/novathesis/wiki/Using-Mac-OS-X)
+* [Using macOS](https://github.com/joaomlourenco/novathesis/wiki/Using-macOS)
 
 ## Recommendations of relevant packages for difference areas
 * [Computer Science and Informatics](packages-computer-science)
