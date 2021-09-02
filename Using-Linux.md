@@ -31,3 +31,18 @@ sudo ln -s "$(kpsewhich -var-value=TEXMFDIST)/fonts/kpfonts-otf" "$HOME/.fonts/O
 sudo fc-cache -svf
 ```
 
+# Arch Linux
+
+As Arch Linux is a bleeding-edge distribution, the packages from the official repositories are generally very up-to-date and can be used with NOVAthesis without the need to download from other sources. It's highly recommended you check out the [TeX-Live documentation on ArchWiki](https://wiki.archlinux.org/title/TeX_Live).
+
+In order to setup your environment, use pacman to install the [`texlive-most`](https://archlinux.org/groups/x86_64/texlive-most/) package group as it includes the main TeX-Live software as well as plenty of useful LaTeX packages. Also install the [`biber`](https://archlinux.org/packages/community/any/biber/) as it is the default bibliography package used by NOVAthesis.
+
+After having set up the environment, you may want to install a [LaTeX editor](https://wiki.archlinux.org/title/List_of_applications/Documents#TeX_editors)
+
+## Working with non-latin characters
+
+If your thesis involves working with non-latin characters, such as Greek characters, you can check out the [`texlive-lang`](https://archlinux.org/groups/x86_64/texlive-lang/) package group, which includes packages to handle many different languages.
+
+## Installing CTAN packages
+
+If the package you intend to use is not in any of the TeX-Live packages in the Arch Linux repositories nor it is in the [AUR](https://aur.archlinux.org) you can install [`tllocalmgr-git`](https://aur.archlinux.org/packages/tllocalmgr-git/) from the [AUR](https://aur.archlinux.org), which is a helpful package manager for Arch Linux with installs LaTeX packages from [CTAN](https://ctan.org/), check out its [usage](https://gitlab.archlinux.org/remy/texlive-localmanager/blob/master/tllocalmgr#L809) to learn how to use it.
