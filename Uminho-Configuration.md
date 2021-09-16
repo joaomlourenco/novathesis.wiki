@@ -3,7 +3,7 @@ The NOVAthesis template has support for all the schools of the University of Min
 
 **As a rule of thumb, you first should download the ZIP file and try a first compilation _without changing anything at all_.** Note that, in a local installation, you might have to install extra packages. In Overleaf, you can **just upload the ZIP file** and try the first compilation, just to check if everything is OK.
 
-**AFTER THAT TRY NOT TO COMPILE THE DOCUMENT BEFORE THE FOLLOWING STEPS**. Some users are not that familiarized with _debugging_ and for the untrained eye, it confuses and, in a hurry, some anxiety. 
+**AFTER THAT TRY NOT TO COMPILE THE DOCUMENT BEFORE THE FOLLOWING STEPS**. Some users are not that familiarized with _debugging_ and for the untrained eye, it can confuse and, in a hurry, can cause also some anxiety. 
 
 **Firstly**, get sure that you've followed the steps in [[https://github.com/joaomlourenco/novathesis#readme]]. It provides instructions for a local configuration, or if you want a Cloud service as _Overleaf_.
 
@@ -45,7 +45,7 @@ Now **you must change the copyright statement**. Search for the line below, unco
 ```
 \ntsetup{copyrightmodifier=by-nc-sa}
 ```
-The above is the default. The other options are, as described in the [Order RT-31_2019](https://alunos.uminho.pt/PT/estudantes/Formataes/1_Despacho_RT-31_2019.pdf) (where you can consult their meaning):
+The above is the default. The other options are, as described in the [Order RT-31-2019](https://alunos.uminho.pt/PT/estudantes/Formataes/1_Despacho_RT-31_2019.pdf) (where you can consult their meaning):
 - `by`
 - `by-sa`
 - `by-nd`
@@ -53,10 +53,10 @@ The above is the default. The other options are, as described in the [Order RT-3
 - `by-nc-sa`
 - `by-nc-nd`
 
-**Now you can compile the document again, and everything should be OK**. The following steps are to change the type of document (PhD or MSc), and the English and the Portuguese titles, and so on. This configuration can be found in the `Config` folder from the 2_*.tex file onwards.
+**Now you can compile the document again, and everything should be OK**. The following steps are to change the type of document (PhD or MSc), and the English and the Portuguese titles, and so on. This configuration can be found in the `Config` folder from the `2_biblatex.tex` file onwards. Note that there are still some configurations in the `1_novathesis.tex`, like the document language. The other configurations in `1_novathesis.tex` you can change accordingly to your needs
 
 # One last remark
-In overleaf **Warnings** (in orange) can be ignored. **Underfull** and **Overfull** box warnings (in blue) can also be ignored, but there are some caveats: to put it simply, something in your document crosses the boundaries of a box or has to be stretched too much to fit that box.  Usually can be ignored, if the final result of the document pleases you. Sometimes you have to address the issue, like it is something that has stepped out of the margin (something in a typewriter font, like URLs, or too many words with slashes (one/two/three/four) or a table is too big, etc. **BUT DON'T WORRY** they are not errors, it's just a way that TeX has to say that something “doesn't fit nicely”. For more on this, check [Understanding underfull and overfull box warnings](https://www.overleaf.com/learn/how-to/Understanding_underfull_and_overfull_box_warnings) and [Overfull/Underfull \hbox warnings when compiling the document](https://tex.stackexchange.com/questions/69759/overfull-underfull-hbox-warnings-when-compiling-the-document). Also, **as a rule of thumb, you shouldn't try to silence warnings**, because sometimes you have to fix them instead of ignoring them. An example of this is a not found citation from BibLatex - the document compiles without errors, but a warning appears saying that some cite key was not found. The resulting document has question marks (or the key name instead of a number, depending on the citation configuration) on the supposed citation's location. The example warning, that happens with this template:
+In overleaf **Warnings** (in orange) can be ignored. **Underfull** and **Overfull** box warnings (in blue) can also be ignored, but there are some caveats: to put it simply, something in your document crosses the boundaries of a box or has to be stretched too much to fit that box.  Usually can be ignored, if the final result of the document pleases you. Sometimes you have to address the issue like it is something that has stepped out of the margin (something in a typewriter font, like URLs, or too many words with slashes (one/two/three/four) or a table is too big, etc. **BUT DON'T WORRY** they are not errors, it's just a way that TeX has to say that something “doesn't fit nicely”. For more on this, check [Understanding underfull and overfull box warnings](https://www.overleaf.com/learn/how-to/Understanding_underfull_and_overfull_box_warnings) and [Overfull/Underfull \hbox warnings when compiling the document](https://tex.stackexchange.com/questions/69759/overfull-underfull-hbox-warnings-when-compiling-the-document). Also, **as a rule of thumb, you shouldn't try to silence warnings**, because sometimes you have to fix them instead of ignoring them. An example of this is a not found citation from BibLatex - the document compiles without errors, but a warning appears saying that some cite key was not found. The resulting document has question marks (or the key name instead of a number, depending on the citation configuration) on the supposed citation's location. The example warning, that happens with this template:
 
 > You have requested package 'NOVAthesisFiles/glossary-xltabular', but the package provides 'glossary-xltabular'.
 
