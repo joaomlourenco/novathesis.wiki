@@ -7,8 +7,8 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 * [Troubleshoot](Troubleshoot), if you are dealing with an annoying error.
 * [FAQ](FAQ), if you have some doubts about this project haunting you (or if you just want to learn a little bit more about it)!
 * [Tips & Tricks](tipsntricks), answering questions of type “_How dow I do X?_” that are not in the FAQ.
-* [Main changes](whats-new-in-the-latest-version) in the latest version (v6.x).
-* [Upgrading](upgrading-novathesis) from v4.x or v5.x to v6.x.
+* [Main changes](whats-new-in-the-latest-version) in the NOVAthesis template latest version (v6.x).
+* [Upgrading](upgrading-novathesis) the  NOVAthesis template from v4.x or v5.x to v6.x.
 
 ## Learning LaTeX
 * [Overleaf LaTeX tutorial](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
