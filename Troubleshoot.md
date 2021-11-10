@@ -2,6 +2,8 @@
 
 This page tries to gather all of the frequent problems faced by users. Please note that this page focuses on common problems - common among all users, despite their setup. If you don't find the solution you're seeking, please try the page matching your operating system ([Windows](Using\ Windows), [Linux](Using\ Linux) or [Mac OS X](Using\ Mac\ OS\ X)).
 
+### [Cleaning up the bibliography](cleaning-the-bibliography) when exported from Mendeley or Zotero
+
 ### How to suppress “In:” in the bibliography?
 Please check [this](http://tex.stackexchange.com/questions/10682/suppress-in-biblatex) and follow the suggestion.
 
