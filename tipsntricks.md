@@ -1,5 +1,5 @@
 * Bibliography
-  * [Cleaning the bibliography] when exported from Mendeley or Zotero
+  * [Cleaning the bibliography](cleaning-the-bibliography) when exported from Mendeley or Zotero
 * Glossaries and Acronyms
   * [Grouping acronyms by the first letter](glossaries-grouping-by-first-letter)
   * [Adding units to the list of symbols](adding-units-to-list-of-symbols)
