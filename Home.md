@@ -35,7 +35,7 @@ Our ❤️ to those that gave something back!
 
 ### € Donations
 
-* **2021** — João Figueira, Manuel Agiró, Bruno Anjos, Sandrina Rodrigues, Jessie Harney, João Barbosa, Ricardo Teixeira, Janak Parajuli, Ganesh Prasad Sigdel, Sahibzada Saadoon Hammad, Pedro Rechena, Filipa Carvalho;
+* **2021** — João Silva, Luís Leston, João Figueira, Manuel Agiró, Bruno Anjos, Sandrina Rodrigues, Jessie Harney, João Barbosa, Ricardo Teixeira, Janak Parajuli, Ganesh Prasad Sigdel, Sahibzada Saadoon Hammad, Pedro Rechena, Filipa Carvalho;
 * **2020** — João Carvalho, David Romão, DisplayersereStream, António Estêvão;
 * **2019** — Jorge Barreto, Raissa Almeida.
 
