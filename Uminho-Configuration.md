@@ -45,6 +45,8 @@ Now **you must change the copyright statement**. Search for the line below, unco
 ```
 \ntsetup{copyrightmodifier=by-nc-sa}
 ```
+**_NOTE: In the most recent versions, the School-specific configurations, such as this one, were moved to separate files. For uminho this file is `Config/9_uminho.tex`._**
+
 The above is the default. The other options are, as described in the [Order RT-31-2019](https://alunos.uminho.pt/PT/estudantes/Formataes/1_Despacho_RT-31_2019.pdf) (where you can consult their meaning):
 - `by`
 - `by-sa`
