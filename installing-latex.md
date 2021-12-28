@@ -21,7 +21,7 @@ For Linux, the decision is also easy: use [TeX Live](https://www.tug.org/texlive
 
 ## Minimal installation in any of the systems above
 
-The “compilation” of the NOVAthesis template requires the additional packages [listed below](). 
+The “compilation” of the NOVAthesis template requires the additional packages [listed below](#package-requirements). 
 
 1. Install [TinyTeX](https://yihui.org/tinytex/) on your system
 1. Open a terminal and “cd …” to the NOVAthesis template directory
