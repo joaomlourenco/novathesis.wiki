@@ -18,3 +18,61 @@ For macOS the decision is easier: use [MacTeX](https://www.tug.org/mactex/), the
 For Linux, the decision is also easy: use [TeX Live](https://www.tug.org/texlive/).  *However*, linux distributions tend to install very outdated versions of TeX Live.  I advise you to go to [TeX Live](https://www.tug.org/texlive/) site, download the web installer, and install it from there…  works smoothly and you get a very up-to-date installation of LaTeX.
 
 *If* you install latex using the web installer from the [TeX Live](https://www.tug.org/texlive/) site, then open a terminal and follow the instructions in [this other Wiki page](https://github.com/joaomlourenco/novathesis/wiki/Using-Linux).
+
+## Minimal installation in any of the systems above
+
+The “compilation” of the NOVAthesis template requires the additional packages [listed below](). 
+
+1. Install [TinyTeX](https://yihui.org/tinytex/) on your system
+1. Open a terminal and “cd …” to the NOVAthesis template directory
+1. Execute `tlmgr update --self --all`
+1. Execute `tlmgr install xifthen ifmtarg xstring graphbox memoir csquotes babel-portuges babel-english microtype colortbl pgf biblatex bookmark glossaries-extra glossaries mfirstuc textcase xfor datatool tracklang xltabular ltablex kpfonts mathalpha gillius fontaxes ifoddpage relsize catoptions biber paralist todonotes makecell wrapfig metalogo lipsum`
+1. Execute `latexmk -pdf template`
+1. You're done with the a PDF named `template.pdf`
+
+## Package requirements
+
+### For the base system (template)
+
+tlmgr
+install
+xifthen
+ifmtarg
+xstring
+graphbox
+memoir
+csquotes
+babel-portuges
+babel-english
+microtype
+colortbl
+pgf
+biblatex
+bookmark
+glossaries-extra
+glossaries
+mfirstuc
+textcase
+xfor
+datatool
+tracklang
+xltabular
+ltablex
+kpfonts
+mathalpha
+gillius
+fontaxes
+ifoddpage
+relsize
+catoptions
+biber
+
+### For the given example(s)
+paralist
+todonotes
+makecell
+wrapfig
+metalogo
+lipsum
+algorithm2e
+
