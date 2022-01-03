@@ -11,7 +11,9 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 * [Upgrading](upgrading-novathesis) the  NOVAthesis template from v4.x or v5.x to v6.x.
 
 ## Warning
-* Please notice that the NOVAthesis template uses `biber` (and not `bibtex`) as the backend bibliography processor. If you use `latexmk` in the terminal, it will just work.  If you compile your LaTeX source within a Text Editor (e.g., TexStudio, TextMaker, etc) you have to ope the _Editor Preferences_ and change something somewhere (depends on the Editor) to use `biber` instead of `bibtex`.
+Please notice that the NOVAthesis template uses `biber` (and not `bibtex`) as the backend bibliography processor. 
+* If you use `latexmk` in the terminal, it will just work.  
+* If you compile your LaTeX source within a Text Editor (e.g., TexStudio, TextMaker, etc) you have to ope the _Editor Preferences_ and change something somewhere (depends on the Editor) to use `biber` instead of `bibtex`.
 
 ## Learning LaTeX
 * [Overleaf LaTeX tutorial](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
