@@ -26,7 +26,7 @@ The “compilation” of the NOVAthesis template requires the additional package
 1. Install [TinyTeX](https://yihui.org/tinytex/) on your system
 1. Open a terminal and “cd …” to the NOVAthesis template directory
 1. Execute `tlmgr update --self --all`
-1. Execute `tlmgr install xifthen ifmtarg xstring graphbox memoir csquotes babel-portuges babel-english microtype colortbl pgf biblatex bookmark glossaries-extra glossaries mfirstuc textcase xfor datatool tracklang xltabular ltablex kpfonts mathalpha gillius fontaxes ifoddpage upquote relsize catoptions biber makeindex paralist todonotes makecell wrapfig metalogo lipsum`
+1. Execute `tlmgr install xifthen ifmtarg xstring graphbox memoir csquotes babel-portuges babel-english microtype colortbl pgf biblatex bookmark glossaries-extra glossaries mfirstuc textcase xfor datatool tracklang xltabular ltablex kpfonts mathalpha gillius inconsolata helvetic fontaxes ifoddpage upquote relsize catoptions biber latexmk makeindex paralist todonotes makecell wrapfig metalogo lipsum`
 1. Execute `latexmk -pdf template`
 1. You're done with the a PDF named `template.pdf`
 
@@ -60,6 +60,8 @@ ltablex
 kpfonts
 mathalpha
 gillius
+inconsolata
+helvetic
 fontaxes
 ifoddpage
 upquote 
@@ -67,6 +69,7 @@ relsize
 catoptions
 biber
 makeindex
+latexmk
 ```
 
 ### For the given example(s)
