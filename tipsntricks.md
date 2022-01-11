@@ -1,11 +1,11 @@
 * Bibliography
   * [Cleaning up the bibliography](cleaning-the-bibliography) when exported from Mendeley or Zotero
+  * [How to have a bibliography per chapter](bib-per-chapter)
+  * Have a look at the [Biblatex Cheat Sheet](http://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf)
 * Glossaries and Acronyms
   * [Grouping acronyms by the first letter](glossaries-grouping-by-first-letter)
   * [Adding units to the list of symbols](adding-units-to-list-of-symbols)
-* Bibliography
-  * Have a look at the [Biblatex Cheat Sheet](http://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf)
-  * [How to have a bibliography per chapter](bib-per-chapter)
+  * [Adding more lists of (acronyms/symbols/…)](adding-more-lists-of)
 * Figures and graphics
   * [Creating Subfigures](subfigures)
 * Tables
