@@ -4,11 +4,14 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 ## Where to go?
 * [Getting Started](Getting-started), if you are a newcomer and you think  LaTeX is a type of rubber, spelled in a funny way. :smile:
 * [Installing LaTeX](installing-latex) in your computer.
+* [Learning LaTeX](learning-latex)
 * [Troubleshoot](Troubleshoot), if you are dealing with an annoying error.
 * [FAQ](FAQ), if you have some doubts about this project haunting you (or if you just want to learn a little bit more about it)!
 * [Tips & Tricks](tipsntricks), answering questions of type “_How dow I do X?_” that are not in the FAQ.
 * [Main changes](whats-new-in-the-latest-version) in the NOVAthesis template latest version (v6.x).
 * [Upgrading](upgrading-novathesis) the  NOVAthesis template from v4.x or v5.x to v6.x.
+* [Recommendations for specific Universities/Schools](recommendations-schools)
+* [Recommendations for specific Operating Systems](recommendations-operating-systems)
 
 ## Warning
 Please notice that the NOVAthesis template uses `biber` (and not `bibtex`) as the backend bibliography processor. 
