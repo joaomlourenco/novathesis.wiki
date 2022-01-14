@@ -11,7 +11,7 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 * [Recommendations for specific Universities/Schools](recommendations-schools)
 * [Recommendations for specific Operating Systems](recommendations-operating-systems)
 * [Recommendations for specific Research Areas](recommendations-research-areas)
-* [Checklist](checklist-delivering-document) for delivering the final document
+* [Checklist](checklist-for-delivering-the-final-document) for delivering the final document
 * [Main changes](whats-new-in-the-latest-version) in the NOVAthesis template latest version (v6.x).
 * [Upgrading](upgrading-novathesis) the  NOVAthesis template from v4.x or v5.x to v6.x.
 
