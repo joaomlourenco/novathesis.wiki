@@ -1,3 +1,5 @@
+Are you delivering your thesis/dissertation soon.  Change the document status from “working“ (default) to “provisinal“ (just before submission) or “final“ (after the defense) and follow the checklist below.
+
 ## Cover
 * Check for misspellings. 
 * Use “\\” to break the (sub)title if necessary.
