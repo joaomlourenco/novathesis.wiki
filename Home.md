@@ -10,6 +10,7 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 * [Tips & Tricks](tipsntricks), answering questions of type “_How dow I do X?_” that are not in the FAQ.
 * [Recommendations for specific Universities/Schools](recommendations-schools)
 * [Recommendations for specific Operating Systems](recommendations-operating-systems)
+* [Recommendations for specific Research Areas](recommendations-research-areas)
 * [Main changes](whats-new-in-the-latest-version) in the NOVAthesis template latest version (v6.x).
 * [Upgrading](upgrading-novathesis) the  NOVAthesis template from v4.x or v5.x to v6.x.
 
@@ -17,25 +18,6 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 Please notice that the NOVAthesis template uses `biber` (and not `bibtex`) as the backend bibliography processor. 
 * If you use `latexmk` in the terminal, it will just work.  
 * If you compile your LaTeX source within a Text Editor (e.g., TexStudio, TextMaker, etc) you must open the _Editor Preferences_ and change something somewhere (depends on the Editor) to use `biber` instead of `bibtex`.
-
-## Learning LaTeX
-* [Overleaf LaTeX tutorial](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
-* [Books](Books) and other resources about LaTeX, for beginners and experts.
-
-## Recommendations for specific Universities/Schools
-* [NOVA School of Science and Technology](nova-fct-help)
-* [Universidade do Minho](Uminho-Configuration)
-
-## Recommendations for specific Operating Systems
-* [Using Windows](https://github.com/joaomlourenco/novathesis/wiki/Using-Windows)
-* [Using Linux](https://github.com/joaomlourenco/novathesis/wiki/Using-Linux)
-* [Using macOS](https://github.com/joaomlourenco/novathesis/wiki/Using-macOS)
-
-## Recommendations of relevant packages for difference areas
-* [Computer Science and Informatics](packages-computer-science)
-* [Physics](packages-computer-physics)
-* [Mathematics](packages-mathematics)
-* _Edit this page to add other areas…_
 
 ## Donators
 
