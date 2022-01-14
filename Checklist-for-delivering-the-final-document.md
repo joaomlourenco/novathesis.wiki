@@ -1,4 +1,4 @@
-Are you delivering your thesis/dissertation soon.  Change the document status from “working“ (default) to “provisinal“ (just before submission) or “final“ (after the defense) and follow the checklist below.
+Are you delivering your thesis/dissertation soon?  Change the document status from “working“ (default) to “provisional“ (just before submission) or “final“ (after the defense), and then follow the checklist below.
 
 ## Cover
 * Check for misspellings. 
