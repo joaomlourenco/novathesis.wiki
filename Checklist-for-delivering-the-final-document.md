@@ -5,6 +5,9 @@
 ## Back cover
 * Check if it is looking all right
 
+## Book spine
+* Check if it is looking all right
+
 ## Front page
 * Sometimes the front page includes new/additional information.  Double check this additional information for misspellings.
 
