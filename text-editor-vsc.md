@@ -8,7 +8,7 @@ In this page we will only focus on the usage of [https://github.com/James-Yu/LaT
 
 Please refer to the extensions [Install](https://github.com/James-Yu/LaTeX-Workshop/wiki/Install) page for an up to date list of requirements.
 
-* LaTeX distribution in system `PATH`. The extension recommends [TeX Live](https://www.tug.org/texlive/) but [MiKTeX](https://miktex.org/)
+* LaTeX distribution in system `PATH`. The extension recommends [TeX Live](https://www.tug.org/texlive/) but [MiKTeX](https://miktex.org/) is also supported. Other distributions may also be supported, however the extension page does not mention them. For details on how to install LaTeX please refer to [Installing LaTeX](installing-latex).
    * If using MiKTeX you are required to install Perl. This is because the default compilation uses `latexmk` which has as a dependency Perl.
    * You need to restart Visual Studio Code after defining the desired LaTeX distribution in the system `PATH`.
 * Install the [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) extension in Visual Studio Code
