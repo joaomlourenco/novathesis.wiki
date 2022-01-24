@@ -24,4 +24,4 @@ For more specific use cases or detailed explanation of the options available ple
 
 Visual studio code does not provide spell check right out of the box for `.tex` files.
 You may add it by installing [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) extension.
-It will out of the box install en-US and en-GB languages but other languages are also supported.
+By default the extension is bundled with en-US and en-GB languages but other languages are also supported.
