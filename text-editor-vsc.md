@@ -2,7 +2,7 @@
 
 Visual Studio Code supports editing, building and previewing the output document all in the same editor window.
 This may be achieved using a bare bones approach (defining run configurations) or using the extension [https://github.com/James-Yu/LaTeX-Workshop](LaTeX-Workshop).
-In this page we will only focus on the usage of [https://github.com/James-Yu/LaTeX-Workshop](LaTeX-Workshop) extension.
+In this page we will only focus on the usage of [LaTeX-Workshop](https://github.com/James-Yu/LaTeX-Workshop) extension.
 
 ## Requirements (2022/01/24)
 
