@@ -1,6 +1,6 @@
 ## Automate PDF compilation with Github Actions
 
-(by @https://github.com/EduardoFAFernandes, discussion [#285](https://github.com/joaomlourenco/novathesis/discussions/285))
+(by [@EduardoFAFernandes](https://github.com/EduardoFAFernandes), discussion [#285](https://github.com/joaomlourenco/novathesis/discussions/285))
 
 Hello everyone 
 
