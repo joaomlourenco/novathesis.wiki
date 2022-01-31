@@ -1,0 +1,4 @@
+# Tips and Tricks
+
+* [**Versioning**](tips-and-tricks-versioning) — How can I mange the multiple versions of my thesis/dissertation?  How do I roll back my dissertation to the state of yesterday?  How do I recover that piece of text I deleted a few days ago?
+* [**GitHub Actions**](tips-and-tricks-github-actions) — How to have GitHub generate the PDF automatically every time I commit my changes?
