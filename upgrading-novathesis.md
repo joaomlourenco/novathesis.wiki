@@ -12,18 +12,18 @@ See below for some basic instruction in the wiki on how to upgrade from both v4.
 
 
 
-# How to convert from v4.x to v6.x
+
+# How to convert from v6.X to a more recent v6.X
 
 **Please follow these instructions carefully!**
 
-This is a rather complex and difficult upgrade and a few things can become problematic.  Please remember ot keep an extra copy of your original (v4.x) version in a safe place.
+Let's say _A is your current version_, and _B is the newest version_.
 
-1. Download the latest version of the template (v6.x).
-2. Replace these (and only these) files in the folder “`Chapters`” (v6.x) with yours (v4.x): 
-		“`chapter*.tex`”, “`appendix*.tex`”, “`annex*.tex`”, “`acronyms.tex`”, “`glossary.tex`”, and “`symbols.tex`”.  DO NOT replace the other files.
-3. For the remainder of the files in your “`Chapters`” (v4.x) folder, namely “`abstract-*.tex`”, “`acknowledgments.tex`”, “`dedicatory.tex`”, and "`quote.tex`", you **must copy-in** your text from the original (v4.x) file to the new file (v6.x).  Please note that you must copy in your text, not the macros and other stuff that was there from the begining.  Lots of things can go wrong here… be very very careful!
-4. Copy your bibliography files (v4.x) into the “`Bibliography`” folder (v6.x)
-4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`template.tex`” (v5.x).  If you leave the configuration files in their default values (everything is commented) it will generate a PhD thesis cover for FCT-NOVA.
+1. Download the latest version of the template (v6.x) — version B
+2. Replace the folders “`Bibliography`”, “`Chapters`”, and  “`Config`” (in B) with your current versions (from A).
+3. If you are upgrading from 6.0.x, 6.1.x, or 6.2.x, you may need to rename these files: `8_packages.tex` => `7_packages.tex` and `7_list_of.tex` => `8_list_of.tex`.
+
+You are done!  😊
 
 
 
@@ -39,18 +39,18 @@ This is a rather complex and difficult upgrade and a few things can become probl
 
 
 
-
-# How to convert from v6.X to a more recent v6.X
+# How to convert from v4.x to v6.x
 
 **Please follow these instructions carefully!**
 
-Let's say _A is your current version_, and _B is the newest version_.
+This is a rather complex and difficult upgrade and a few things can become problematic.  Please remember ot keep an extra copy of your original (v4.x) version in a safe place.
 
-1. Download the latest version of the template (v6.x) — version B
-2. Replace the folders “`Bibliography`”, “`Chapters`”, and  “`Config`” (in B) with your current versions (from A).
-3. If you are upgrading from 6.0.x, 6.1.x, or 6.2.x, you may need to rename these files: `8_packages.tex` => `7_packages.tex` and `7_list_of.tex` => `8_list_of.tex`.
-
-You are done!  😊
+1. Download the latest version of the template (v6.x).
+2. Replace these (and only these) files in the folder “`Chapters`” (v6.x) with yours (v4.x): 
+		“`chapter*.tex`”, “`appendix*.tex`”, “`annex*.tex`”, “`acronyms.tex`”, “`glossary.tex`”, and “`symbols.tex`”.  DO NOT replace the other files.
+3. For the remainder of the files in your “`Chapters`” (v4.x) folder, namely “`abstract-*.tex`”, “`acknowledgments.tex`”, “`dedicatory.tex`”, and "`quote.tex`", you **must copy-in** your text from the original (v4.x) file to the new file (v6.x).  Please note that you must copy in your text, not the macros and other stuff that was there from the begining.  Lots of things can go wrong here… be very very careful!
+4. Copy your bibliography files (v4.x) into the “`Bibliography`” folder (v6.x)
+4. Go through the files in the “`Config`” folder (v6.x), **one-by-one**, and copy-in the relevant information from your “`template.tex`” (v5.x).  If you leave the configuration files in their default values (everything is commented) it will generate a PhD thesis cover for FCT-NOVA.
 
 
 # Help and support
