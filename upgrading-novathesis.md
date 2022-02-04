@@ -21,6 +21,7 @@ Let's say _A is your current version_, and _B is the newest version_.
 
 1. Download the latest version of the template (v6.x) — version B
 2. Replace the folders “`Bibliography`”, “`Chapters`”, and  “`Config`” (in B) with your current versions (from A).
+3. In file `3_cover.tex` the syntax of most commands changed from square brackets to parenthesis, ie.e., `\command[…]{…}` to `\command(…){…}`
 3. If you are upgrading from 6.0.x, 6.1.x, or 6.2.x, you may need to rename these files: `8_packages.tex` => `7_packages.tex` and `7_list_of.tex` => `8_list_of.tex`.
 
 You are done!  😊
