@@ -1,5 +1,11 @@
 # Widows and Orphans
 
+---------------
+
+_**ADVICE:** You should only worry with Widows and Orphans in the **provisional** or **final** document!_
+
+---------------
+
 Definition of “_Widows and Orphans_” in typesetting, by the [The Chicago Manual of Style](https://en.wikipedia.org/wiki/The_Chicago_Manual_of_Style):
 
 * **Widow** — A paragraph-ending line that falls at the beginning of the following page or column, thus separated from the rest of the text. Mnemonically, a widow is “alone at the top” (of the family tree but, in this case, of the page).
