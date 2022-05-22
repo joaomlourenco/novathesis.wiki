@@ -30,7 +30,7 @@ Our ❤️ to those that gave something back!
 
 ### € Donations
 
-* **2022** — Gonçalo Amaro, Mário Oliveira;
+* **2022** — Bruno Cipriano, Carolina Camacho, Costel Tabarcea, Fábio Gregório, Gonçalo Amaro, Mário Oliveira, Pedro Moreira, Vítor Augusto;
 * **2021** — Beatriz Félix, Bruno Anjos, Catarina Carvalho, Filipa Carvalho, Ganesh Prasad Sigdel, Janak Parajuli, Jessie Harney, João Barbosa, João Figueira, João Silva, Lara Neves, Luís Leston, Manuel Agiró, Pedro Rechena, Ricardo Teixeira, Sahibzada Saadoon Hammad, Sandrina Rodrigues;
 * **2020** — António Estêvão, David Romão, DisplayersereStream, João Carvalho;
 * **2019** — Jorge Barreto, Raissa Almeida.
