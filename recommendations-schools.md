@@ -1,3 +1,3 @@
 ### Specific instructions for…
 
-* [Universidade do Minho](Uminho Configuration)
+* [Universidade do Minho](Uminho-Configuration)
