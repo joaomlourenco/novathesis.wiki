@@ -13,7 +13,7 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
   * [Troubleshoot](Troubleshoot), if you are dealing with an annoying error.
   * [FAQ](FAQ), if you have some doubts about this project haunting you (or if you just want to learn a little bit more about it)!
   * [Tips & Tricks](tipsntricks), answering questions of type “_How dow I do X?_” that are not in the FAQ.
-  * Recommendations for specific [Universities/Schools](recommendations-schools)
+  * Recommendations for specific [Universities/Schools](Specific-instructions-for-Universities-and-Schools)
   * Recommendations for specific [Operating Systems](recommendations-operating-systems)
   * Recommendations for specific [Research Areas](recommendations-research-areas)
   * Recommendations for specific [Text Editors](recommendations-text-editors)
