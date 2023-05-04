@@ -1,4 +1,5 @@
 # _7 Steps_ for configuring UM template
+<img align="right" width="600" alt="image" src="https://user-images.githubusercontent.com/2064643/236212255-c08f3d8e-5d0e-4657-9ee2-f07f9270cbc0.png">
 The NOVAthesis template has support for all the schools of the University of Minho and has all the customization needed for every School. In future editions of this wiki, images will be added for more clarity.
 
 **As a rule of thumb, you first should download the ZIP file and try a first compilation _without changing anything at all_.** Note that, in a local installation, you might have to install extra packages. In Overleaf, you can **just upload the ZIP file** and try the first compilation, just to check if everything is OK.
