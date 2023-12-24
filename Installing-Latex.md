@@ -22,3 +22,9 @@ To me, the answer is rather simple:
 
 * If you are short in disk space, choose [MikTeX](https://miktex.org/).
 * If you want compatibility and have lots of free disk space, use [TeX Live](https://www.tug.org/texlive/).
+
+
+# Final advice
+
+No matter which distribution you install, remember to download and install a proper [LaTeX text editor](recommendations-text-editors).
+
