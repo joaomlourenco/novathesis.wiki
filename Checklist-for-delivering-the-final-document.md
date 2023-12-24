@@ -42,7 +42,7 @@ Are you delivering your thesis/dissertation soon?  Change the document status fr
 
 ## List of (something)
 * Check that the _List_of_Something_ looks good, and that the hyperlinks are working properly.
-* Avoid very long entries (with many lines) in the _List_of_Something_ by setting the optional argument in the `\caption` as
+* Avoid both citations and very long entries (with many lines) in the _List_of_Something_ by setting the optional argument in the `\caption` as
 ```latex
 \caption[Caption for the index.]{Caption for the “object” in the main text.}
 ```
