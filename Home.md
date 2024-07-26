@@ -37,7 +37,7 @@ Our ❤️ to those that gave something back!
 
 | **YEAR** |   **€€** | Donors    |
 |     ---: |     ---: | :---      |
-| 2024 |  --.-- | Nuno Silva |
+| 2024 |  15.00 | Nuno Silva, Sofia Charrua |
 | 2023 |  61.05 | Davide Venturelli, Hélder Costa, João Gomes, Marta Dias, Miguel Matos, Pedro Noronha, Ricardo Ribeiro, Rui Margarido, Sandra Hung, Sílvia Guerra |
 | 2022 | 145.00 | Pedro Moreira, Gonçalo Amaro, Mário Oliveira, Coste Tabarcea, Bruno Cipriano, Fábio Gregório, Vítor Augusto, Carolina Camacho, André Rosa, João Saramago, Daniela Cardoso, Nuno Eusebio |
 | 2021 | 252.00 | Ana Nabais, Beatriz Félix, Bruno Anjos, Catarina M Carvalho, Filipa Carvalho, Janak Parajuli, Jessie Harney, Joana Freitas, Joao Barbosa, Joao Figueira, João Lourenço, Joao Silva, Lara Neves, Luís Leston, Pedro Rechena, Sandrina Rodrigues |
