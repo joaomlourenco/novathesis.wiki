@@ -12,13 +12,13 @@ to file `Config/5_packages.tex`.
 
 Since version "6.9.12", the NOVAthesis template supports the redefinition of important strings with
 ```latex
-\ntlangsetup{LANG/MACRO=New value}
+\ntlangsetup*{LANG/MACRO=New value}
 ```
 for example
 ```latex
-\ntlangsetup{pt/contents=O Índice}
-\ntlangsetup{en/listfigure=The List of Figures}
-\ntlangsetup{pt/acronym=Siglas e Acrónimos}
+\ntlangsetup*{pt/contents=O Índice}
+\ntlangsetup*{en/listfigure=The List of Figures}
+\ntlangsetup*{pt/acronym=Siglas e Acrónimos}
 ```
 Just find out the right name for the macro you want to redefine, and then use the commands above in file `Config/5_packages.tex`.
 
