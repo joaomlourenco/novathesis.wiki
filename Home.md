@@ -3,7 +3,7 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 
 ## Where to go?
 * Getting started with LaTeX
-  * [Getting Started](Getting-started), if you are a newcomer, and you think LaTeX is a type of rubber, spelled in a funny way. :smile:
+  * [Getting Started with LaTeX](Getting-started), if you are a newcomer, and you think LaTeX is a type of rubber, spelled in a funny way. :smile:
   * [Learning LaTeX](learning-latex)
   * [Installing LaTeX](installing-latex) in your computer.
   * Recommendations for LaTeX-aware [Text Editors](recommendations-text-editors)
