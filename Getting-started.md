@@ -1,4 +1,4 @@
-## Getting started
+## Getting started with LaTeX
 
 ### What exactly is LaTeX?
 
