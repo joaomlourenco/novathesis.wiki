@@ -20,6 +20,10 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
   * Customization for particular [Universities/Schools](Specific-instructions-for-Universities-and-Schools)
   * Customization for particular [Operating Systems](recommendations-operating-systems)
   * Customization for particular [Research Areas](recommendations-research-areas)
+
+* Useful (bash/perl/…) scripts
+  * [`clean-all-except.sh`](scripts-clean-all-except) — cleans extra/unnecessary files.
+
  
 
 ## Warning
