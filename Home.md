@@ -15,8 +15,9 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
   * [FAQ](FAQ), if you have some doubts about this project haunting you (or if you just want to learn a little bit more about it)!
   * [Tips & Tricks](tipsntricks), answering questions of type “_How dow I do X?_” that are not in the FAQ.
 
-* Specialized recommendations of…
+* Specialized recommendations for…
   * Interesting packages.
+  * Using the [Arial font](using-the-arial-font)
   * Customization for particular [Universities/Schools](Specific-instructions-for-Universities-and-Schools)
   * Customization for particular [Operating Systems](recommendations-operating-systems)
   * Customization for particular [Research Areas](recommendations-research-areas)
