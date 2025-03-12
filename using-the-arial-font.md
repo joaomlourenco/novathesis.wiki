@@ -1,4 +1,4 @@
-# Configuring the NOVAthesis template to use the Arial font: _8 simple steps_
+# Configuring the NOVAthesis template to use the Arial font: _10 simple steps_
 
 <img align="right" width="300" alt="image" src="https://github.com/user-attachments/assets/da2eb514-941b-412a-9e24-b10bd3c87cd0">
 
