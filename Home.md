@@ -42,6 +42,7 @@ Our ❤️ to those that gave something back!
 
 | **YEAR** |   **€€** | Donors    |
 |     ---: |     ---: | :---      |
+| 2025 | 20.00 | Renan Ribeiro |
 | 2024 |  15.00 | Inês Martins, Nuno Silva, Sofia Charrua |
 | 2023 |  61.05 | Davide Venturelli, Hélder Costa, João Gomes, Marta Dias, Miguel Matos, Pedro Noronha, Ricardo Ribeiro, Rui Margarido, Sandra Hung, Sílvia Guerra |
 | 2022 | 145.00 | Pedro Moreira, Gonçalo Amaro, Mário Oliveira, Coste Tabarcea, Bruno Cipriano, Fábio Gregório, Vítor Augusto, Carolina Camacho, André Rosa, João Saramago, Daniela Cardoso, Nuno Eusebio |
