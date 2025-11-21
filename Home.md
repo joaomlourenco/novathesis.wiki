@@ -38,7 +38,7 @@ Our ❤️ to those that gave something back!
 
 ### € Donations
 
-**TOTAL RECEIVED (5 years: 2019–2023)**: 524.05 EUR
+**TOTAL RECEIVED (5 years: 2019–2025)**: 524.05 EUR
 
 | **YEAR** |   **€€** | Donors    |
 |     ---: |     ---: | :---      |
