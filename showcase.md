@@ -67,8 +67,8 @@
 
 
 ### Universidade Lusófona – Escola de Ciências Econômicas e das Organizações (ULHT–MGE )
-<kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulht-mge-phd-en" height="200" alt="Cover of ulht-mge-phd-en"></kbd>&nbsp;&nbsp;
-  <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulht-mge-msc-en" height="200" alt="Cover of ulht-mge-msc-en"></kbd>&nbsp;&nbsp;
+<kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulht-mge-phd-en.svg" height="200" alt="Cover of ulht-mge-phd-en"></kbd>&nbsp;&nbsp;
+  <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulht-mge-msc-en.svg" height="200" alt="Cover of ulht-mge-msc-en"></kbd>&nbsp;&nbsp;
 
 
 
