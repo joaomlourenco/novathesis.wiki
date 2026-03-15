@@ -22,6 +22,21 @@ for example
 ```
 Just find out the right name for the macro you want to redefine, and then use the commands above in file `Config/5_packages.tex`.
 
+Below are some of the common requests:
+
+| MACRO      | VALUE           | DESCRIPTION                         |
+| :--------- | :-------------- | :---------------------------------- |
+| contents   | Contents        | Table of Contents header            |
+| listfigure | List of Figures | Header for \listoffigures           |
+| listtable  | List of Tables  | Header for \listoftables            |
+| bib        | Bibliography    | Header for report or book classes   |
+| ref        | References      | Header for the article class        |
+| index      | Index           | Header for the theindex environment |
+| glossary   | Glossary        | Title of the main glossary          |
+| acronym    | Acronyms        | Title of the list of acronyms (if the acronym option is used) |
+| glssymbolsgroup | Symbols    | Header for the symbols section (group) of a glossary          |
+| glsnumbersgroup | Numbers    | Header for the numbers section (group) of a glossary          |
+
 ### 3. How to make a bibliography local to a Chapter / Appendix / Annex?
 
 Just follow this lines…
