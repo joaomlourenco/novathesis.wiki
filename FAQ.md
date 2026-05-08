@@ -1,5 +1,7 @@
 ## Frequently Asked Questions (FAQ)
 
+*Focus: Intentional “How-to” questions regarding document styling and configuration.*
+
 ### 1. How to make all chapters start on an odd-numbered page?
 
 Add the following command to your `Config/5_packages.tex` file:
