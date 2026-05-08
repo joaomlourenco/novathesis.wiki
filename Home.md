@@ -32,6 +32,12 @@ Please notice that the NOVAthesis template uses `biber` (and not `bibtex`) as th
 * If you use `latexmk` in the terminal, it will just work.  
 * If you compile your LaTeX source within a Text Editor (e.g., TexStudio, TextMaker, etc) you must open the _Editor Preferences_ and change something somewhere (depends on the Editor) to use `biber` instead of `bibtex`. Even better if you can make it work with `latexmk`.  Follow the recommendations for specific [Text Editors](recommendations-text-editors).
 
+
+## Showcase
+— Please visit the [showcase page](showcase)
+
+
+
 ## Donators
 
 Our ❤️ to those who gave something back!  
@@ -51,10 +57,6 @@ Our ❤️ to those who gave something back!
 | 2020 |  51.00 | António Estêvão, David Romão, DisplayersereStream, João Carvalho |
 | 2019 |  15.00 | Jorge Barreto, Raissa Almeida |
 
-
-
-### Showcase
-— Please visit the [showcase page](showcase)
 
 
 
