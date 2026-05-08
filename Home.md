@@ -11,9 +11,9 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
 * Using the NOVAthesis template to write your thesis / dissertations
   * [Customizing the template](Customizing-the-template).
   * [Checklist](Checklist-for-delivering-the-final-document) for delivering the final document
-  * [Troubleshoot](Troubleshoot), if you are dealing with an annoying error.
-  * [FAQ](FAQ), if you have some doubts about this project haunting you (or if you just want to learn a little bit more about it)!
-  * [Tips & Tricks](tipsntricks), answering questions of type “_How dow I do X?_” that are not in the FAQ.
+  * [FAQ](FAQ) — Intentional “How-to” questions regarding document styling and configuration.
+  * [Troubleshoot](Troubleshoot) — Fixing errors, warnings, and unexpected visual artifacts.
+  * [Tips & Tricks](tipsntricks) — Advanced workflows, automation, and professional typesetting.
 
 * Specialized recommendations for…
   * Interesting packages.
