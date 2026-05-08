@@ -53,7 +53,12 @@ Our ❤️ to those who gave something back!
 
 
 ### Contributors (patches and new features)
-- Please visit the [Contributors Page](https://github.com/joaomlourenco/novathesis/graphs/contributors).
+
+<a href="https://github.com/joaomlourenco/novathesis/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=joaomlourenco/novathesis" />
+</a>
+
+Made with [contrib.rocks](https://contrib.rocks).
 
 ### Showcase
 — Please visit the [showcase page](showcase)
