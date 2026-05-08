@@ -16,8 +16,8 @@ This wiki is open to anyone willing to contribute with suggestions and recommend
   * [Tips & Tricks](tipsntricks) — Advanced workflows, automation, and professional typesetting.
 
 * Specialized recommendations for…
-  * Interesting packages.
-  * Using the [Arial font](using-the-arial-font)
+  * [Interesting packages](interesting-packages).
+  * Using non-standard LateX Fonts, like [Arial](using-the-arial-font), [Calibri](using-the-arial-font), [Verdana](using-the-arial-font), etc.
   * Customization for particular [Universities/Schools](Specific-instructions-for-Universities-and-Schools)
   * Customization for particular [Operating Systems](recommendations-operating-systems)
   * Customization for particular [Research Areas](recommendations-research-areas)
