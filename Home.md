@@ -34,7 +34,7 @@ Please notice that the NOVAthesis template uses `biber` (and not `bibtex`) as th
 
 ## Donators
 
-Our ❤️ to those that gave something back!  
+Our ❤️ to those who gave something back!  
 
 ### € Donations
 
