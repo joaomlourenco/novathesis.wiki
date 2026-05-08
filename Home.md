@@ -52,6 +52,12 @@ Our ❤️ to those who gave something back!
 | 2019 |  15.00 | Jorge Barreto, Raissa Almeida |
 
 
+
+### Showcase
+— Please visit the [showcase page](showcase)
+
+
+
 ### Contributors (patches and new features)
 
 <a href="https://github.com/joaomlourenco/novathesis/graphs/contributors">
@@ -59,8 +65,5 @@ Our ❤️ to those who gave something back!
 </a>
 
 Made with [contrib.rocks](https://contrib.rocks).
-
-### Showcase
-— Please visit the [showcase page](showcase)
 
 
