@@ -1,27 +1,31 @@
-# Troubleshoot
+## Troubleshoot
 
-This page tries to gather all of the frequent problems faced by users. Please note that this page focuses on common problems - common among all users, despite their setup. If you don't find the solution you're seeking, please try the page matching your operating system ([Windows](Using\ Windows), [Linux](Using\ Linux) or [Mac OS X](Using\ Mac\ OS\ X)).
+*Focus: Fixing errors, warnings, and unexpected visual artifacts.*
 
-### [Cleaning up the bibliography](cleaning-the-bibliography) when exported from Mendeley or Zotero
+### I see a black square/rectangle at the end of a line!
 
-### How to suppress “In:” in the bibliography?
-Please check [this](http://tex.stackexchange.com/questions/10682/suppress-in-biblatex) and follow the suggestion.
+This is the **Overfull hbox** indicator. It appears because a line of text is slightly too long and "bleeding" into the margin.
 
-### I get this strange error with something about "geometry"…
-This template requires the "geometry" package to be at v5.0 (dated 2010/02/12) or later!  Please check the version of your geometry package before reporting errors. The best way to overcome this problem is to update your LaTeX installation to the most recent version.
+* **Fix:** Change the `documentclass` option from `draft` to `final`. However, it is better to fix the spacing or hyphenation in that specific line first!
 
-### The spacing between items in my glossary is not uniform! (*)
-Solution from [here](http://www.latex-community.org/forum/viewtopic.php?f=5&t=17114).  
-Please add `\renewcommand{\glsgroupskip}{}` before `\begin{document}`.   
+### The spacing in my glossary is not uniform!
 
->(*) Thanks to Luís Silva for the hint!
+If you find the vertical gaps between glossary groups inconsistent, add this to your preamble (before `\begin{document}`):
 
-### How do I remove that black square/rectangle at the end of some lines/paragraphs/figures/etc…?
-The objective of that square is to inform you that that line is slightly longer than it should (sometimes is is just a couple of points, hardly detectable by eyesight). The square will not be shown if you switch the "documentclass option" option from `draft` to `final`.
+```latex
+\renewcommand{\glsgroupskip}{}
 
-### I've got _this other error_ that I do not know how to solve! Where can I get some help?
-You may try:
+```
 
-* the [Google support group](https://groups.google.com/forum/#!topic/unlthesis/), preferentially if your doubts are related with this template.
-* our [Facebook group](https://www.facebook.com/groups/1592750667656273/), preferentially if your doubts are related with LaTeX itself; 
-* your friends;
+### Error: "geometry" package version mismatch
+
+The template requires `geometry` v5.0 (2010) or later. If you see this error, your LaTeX distribution is likely very outdated. **Solution:** Run an update via MiKTeX Console or TeX Live Utility.
+
+### Cleaning up Mendeley/Zotero exports
+
+Exported `.bib` files often contain "junk" fields (like `abstract` or `file`) that break compilation. See our guide on [Cleaning the Bibliography](https://www.google.com/search?q=cleaning-the-bibliography) for scripts to automate this.
+
+### Still stuck?
+
+* **Template Specifics:** Visit the [Google Support Group](https://groups.google.com/forum/#!topic/unlthesis/).
+* **General LaTeX Questions:** Join our [Facebook/Community Group](https://www.facebook.com/groups/1592750667656273/).
