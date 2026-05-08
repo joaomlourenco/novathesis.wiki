@@ -1,28 +1,65 @@
-# Visual Studio Code
+# Visual Studio Code for LaTeX
 
-Visual Studio Code supports editing, building and previewing the output document all in the same editor window.
-This may be achieved using a bare bones approach (defining run configurations) or using the extension [https://github.com/James-Yu/LaTeX-Workshop](LaTeX-Workshop).
-In this page we will only focus on the usage of [LaTeX-Workshop](https://github.com/James-Yu/LaTeX-Workshop) extension.
+Visual Studio Code (VS Code) is now a premier environment for LaTeX, offering a "what you see is what you get" experience through integrated side-by-side editing, automated building, and a high-performance internal PDF viewer.
 
-## Requirements (2022/01/24)
+The gold standard for this workflow is the [LaTeX Workshop](https://github.com/James-Yu/LaTeX-Workshop) extension.
 
-Please refer to the extensions [Install](https://github.com/James-Yu/LaTeX-Workshop/wiki/Install) page for an up to date list of requirements.
+## Requirements (Updated 2026)
 
-* LaTeX distribution in system `PATH`. The extension recommends [TeX Live](https://www.tug.org/texlive/) but [MiKTeX](https://miktex.org/) is also supported. Other distributions may also be supported, however the extension page does not mention them. For details on how to install LaTeX please refer to [Installing LaTeX](installing-latex).
-   * If using MiKTeX you are required to install Perl. This is because the default compilation uses `latexmk` which has as a dependency Perl.
-   * You need to restart Visual Studio Code after defining the desired LaTeX distribution in the system `PATH`.
-* Install the [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) extension in Visual Studio Code
-   * After installation you will have a new _TeX_ sidebar.
+Before configuring VS Code, you must have a LaTeX engine installed on your OS.
 
-## Usage
+* **LaTeX Distribution:** Ensure a distribution is in your system `PATH`.
+* **TeX Live:** (Recommended for Linux/Windows) The most comprehensive and stable.
+* **MiKTeX:** (Recommended for Windows/macOS) Features a convenient "install-on-the-fly" package manager.
+* **MacTeX:** The standard for macOS users.
 
-The typical usage is to open a `.tex` file and then in _TeX_ sidebar you will have the option to build the file.
-For previewing the output document, all you have to do is click on the preview button at the top right corner of the Visual Studio Code Window.
 
-For more specific use cases or detailed explanation of the options available please refer to the page extension [Wiki page](https://github.com/James-Yu/LaTeX-Workshop/wiki)
+* **Perl:** Essential if you use `latexmk` (the default build tool for the extension).
+* *Note: On Windows, MiKTeX users often forget this; install Strawberry Perl or use the version bundled with Git for Windows.*
 
-## Spell check
 
-Visual studio code does not provide spell check right out of the box for `.tex` files.
-You may add it by installing [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) extension.
-By default the extension is bundled with en-US and en-GB languages but other languages are also supported.
+* **VS Code Extension:** Install [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) from the Marketplace.
+
+---
+
+## Getting Started
+
+### 1. The TeX Sidebar
+
+Once the extension is installed, a **TeX icon** (usually a stylized 'A') appears in the Activity Bar. This is your command center for:
+
+* **Commands:** Building, cleaning auxiliary files, and syncing PDF to source.
+* **Structure:** Navigating your document via sections, figures, and tables.
+* **Snippets:** Quick access to math symbols and environments.
+
+### 2. Building your Document
+
+The extension defaults to **"Build on Save."** Simply press `Ctrl+S` (or `Cmd+S`), and the extension will automatically run the necessary tools (`pdflatex`, `bibtex`, etc.) to generate your PDF.
+
+### 3. Integrated Preview
+
+You no longer need an external PDF reader like Adobe or Sumatra.
+
+* **To View:** Click the "View LaTeX PDF" icon in the top-right editor bar.
+* **SyncTeX:** Use `Ctrl+Click` in the PDF to jump to the corresponding line in the code, or `Alt+J` in the code to find that spot in the PDF.
+
+---
+
+## Advanced Usage & Tips
+
+| Feature | Description |
+| --- | --- |
+| **Intellisense** | Start typing `\cite{` or `\ref{` to see a dropdown of your bibliography keys or labels. |
+| **Math Preview** | Hover over a LaTeX math environment to see a live render of the equation in a tooltip. |
+| **Linting** | Use `chktex` (usually included in your LaTeX distribution) to catch common formatting errors in real-time. |
+
+---
+
+## Modern Spell Check & Grammar
+
+Standard VS Code still lacks a native LaTeX-aware spell checker. For a professional setup, use:
+
+1. **[Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker):** Great for basic typos. It ignores LaTeX commands so it won't flag `\section` as an error.
+2. **[LTeX](https://www.google.com/search?q=https://marketplace.visualstudio.com/items%3FitemName%3Dvalentjn.vscode-ltex):** (Highly Recommended) This provides **Grammarly-style** checks using LanguageTool. It understands LaTeX syntax and checks for grammar, style, and spelling across multiple languages.
+
+> **Pro Tip:** If your project is large, create a `.vscode/settings.json` file in your folder to define specific build recipes (like using `XeLaTeX` or `LuaLaTeX`) that are unique to that project.
