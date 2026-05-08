@@ -1,17 +1,34 @@
-# Configuring the NOVAthesis template to use the Arial font: _10 simple steps_
+# Using Professional Fonts in NOVAthesis
 
-<img align="right" width="300" alt="image" src="https://github.com/user-attachments/assets/da2eb514-941b-412a-9e24-b10bd3c87cd0">
+The NOVAthesis template simplifies font management by automatically attempting to download supported fonts (**Arial, Calibri, Futura, NewsGotT, VerdanaPro**). If you use a custom font not on this list, you must provide the files manually.
 
-1. Start by [downloading the NOVAthesis ZIP file from the repository](https://github.com/joaomlourenco/novathesis) and expand the ZIP file.
-2. Compile the template **without changing anything at all**.
-3. In your text editor, change the LaTeX compiler to "LuaLaTeX" (instead of "pdfLaTeX").  Ask Google how to configure your text editor or Overleaf to use LuaLaTeX.
-4. Delete the `template.pdf` file and recompile again the template, this time using LuaLaTeX, **without changing anything at all**.
-5. Download the Arial font from: `https://github.com/joaomlourenco/novathesis-extras/raw/refs/heads/main/Fonts/Calibri.zip`
-6. Create a folder `Fonts` as `NOVAthesisFiles/FontStyles/Fonts/`.  If you are using Overleaf, you still need to create this folder in the left pane.
-7. Unzip the file and copy the files `Calibri.ttf`, `Calibrib.ttf`, `Calibrii.ttf`, and `Calibriz.ttf` to the `NOVAthesisFiles/FontStyles/Fonts/` folder.  Is you are using Overleaf, upload the four files to the `Fonts` folder.
-8. Open `Config/1_novathesis.tex` and near line 140 uncomment the `\ntsetup{style/font=…}` command and change it to
+## Configuring the template to use Calibri: *6 simple steps*
+
+1. **Clean Start:** Download the [NOVAthesis ZIP file](https://github.com/joaomlourenco/novathesis) and compile it **without changes** first to ensure your environment is working.
+2. **Switch to LuaLaTeX:** In your editor (VS Code, TeXstudio, or Overleaf), change the LaTeX engine from `pdfLaTeX` to **`LuaLaTeX`**. This is required for modern font handling.
+3. **Download the Font:** If the template does not download it automatically, grab the ZIP from the [extras repository](https://github.com/joaomlourenco/novathesis-extras/raw/refs/heads/main/Fonts/Calibri.zip).
+4. **Place the Files:** * Create a folder named `Fonts` inside `NOVAthesisFiles/FontStyles/`.
+* Unzip and move the four `.ttf` files (`Calibri.ttf`, `Calibrib.ttf`, etc.) into that folder.
+* *On Overleaf: Create the folder in the left sidebar and upload the files there.*
+
+
+5. **Activate in Config:** Open `Config/1_novathesis.tex`. Near line 140, uncomment the `\ntsetup{style/font=...}` command and set it to:
 ```latex
 \ntsetup{style/font=calibri}
+
 ```
-9. Compile the tempalte and confirm that you got the main text in Arial font.
-10. Now, and only now, customize the tempalte to your school, etc…
+
+
+6. **Recompile:** Delete your previous `template.pdf` and compile using **LuaLaTeX**. Confirm the text now renders in Calibri.
+
+---
+
+### Pro Tips for Fonts
+
+* **Automated Fonts:** If you select `arial`, `calibri`, `futura`, `newsgott`, or `verdanapro`, the template will try to fetch the files for you. Ensure you have an active internet connection during the first compile.
+* **Manual Fonts:** If you are using a font outside the supported list, follow the folder structure in **Step 4** above, but ensure your filenames match what your LaTeX font-spec expects.
+* **Why LuaLaTeX?** Unlike older engines, LuaLaTeX can use standard TrueType (`.ttf`) and OpenType (`.otf`) fonts installed on your system or inside your project folder directly.
+
+---
+
+> **Note:** Make sure you don't mix up Arial and Calibri! If your school requires **Arial**, ensure you download the Arial ZIP and set `style/font=arial` in the config.
