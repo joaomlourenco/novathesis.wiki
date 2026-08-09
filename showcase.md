@@ -59,6 +59,9 @@
              alt="Cover of nova-fct-msc-en-lua-n" />
       </a>
     </td>
+    <td>
+        PhD Dissertation
+    </td>
   </tr>
   <tr>
     <td colspan="3">
