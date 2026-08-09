@@ -112,7 +112,46 @@
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-S.svg" target="_blank">
         <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-S.svg" 
              width="400" 
-             alt="Cover of nova-fct-msc-en-lua-S" /></kbd>
+             alt="Cover of nova-fct-cbbi-msc-en-lua-S" /></kbd>
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+<table border="1" style="border-collapse: collapse; text-align: center;">
+  <tr>
+    <td colspan="3" align="center"><b>BSc in Computer Science — APDC<b/></td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-msc-en-lua-N.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-msc-en-lua-N.svg" 
+             width="130" 
+             alt="Cover of nova-fct-di-adc-msc-en-lua-n" /></kbd>
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-msc-en-lua-1.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-msc-en-lua-1.svg" 
+             width="130" 
+             alt="Cover of nova-fct-di-adc-msc-en-lua-1" /></kbd>
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-msc-en-lua-2.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-msc-en-lua-2.svg" 
+             width="130" 
+             alt="Cover of nova-fct-di-adc-msc-en-lua-2" /></kbd>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-msc-en-lua-S.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-msc-en-lua-S.svg" 
+             width="400" 
+             alt="Cover of nova-fct-di-adc-msc-en-lua-S" /></kbd>
       </a>
     </td>
   </tr>
