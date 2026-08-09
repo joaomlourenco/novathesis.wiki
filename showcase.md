@@ -319,8 +319,11 @@
 
 
 
-
 ### Universidade Nova de Lisboa — Escola Nacional de Saúde Pública (NOVA ENSP)
+
+<table>
+<tr>
+<td valign="top">
 
 <table border="1" style="border-collapse: collapse; text-align: center;">
   <tr>
@@ -353,6 +356,9 @@
   </tr>
 </table>
 
+</td>
+<td valign="top">
+
 <table border="1" style="border-collapse: collapse; text-align: center;">
   <tr>
     <td colspan="2" align="center"><b>MSc Thesis<b/></td>
@@ -384,6 +390,9 @@
   </tr>
 </table>
 
+</td>
+</tr>
+</table>
 
 
 ### Universidade de Lisboa — Instituto Superior Técnico (ULISBOA IST)
