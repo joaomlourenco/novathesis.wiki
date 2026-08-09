@@ -354,26 +354,26 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-phd-en-lua-1.svg" target="_blank">
-        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-phd-en-lua-1.svg" 
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-phd-en-lua-1.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-phd-en-lua-1.svg" 
              width="130" 
-             alt="Cover of ulisboa-ist-phd-en-lua-1" /></kbd>
+             alt="Cover of nova-ensp-phd-en-lua-1" /></kbd>
       </a>
     </td>
     <td align="center">
-      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-phd-en-lua-2.svg" target="_blank">
-        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-phd-en-lua-2.svg" 
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-phd-en-lua-2.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-phd-en-lua-2.svg" 
              width="130" 
-             alt="Cover of ulisboa-ist-phd-en-lua-2" /></kbd>
+             alt="Cover of nova-ensp-phd-en-lua-2" /></kbd>
       </a>
     </td>
   </tr>
   <tr>
     <td colspan="2">
-      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-phd-en-lua-S.svg" target="_blank">
-        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-phd-en-lua-S.svg" 
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-phd-en-lua-S.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-phd-en-lua-S.svg" 
              width="400" 
-             alt="Cover of ulisboa-ist-phd-en-lua-S" /></kbd>
+             alt="Cover of nova-ensp-phd-en-lua-S" /></kbd>
       </a>
     </td>
   </tr>
@@ -385,26 +385,26 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-msc-en-lua-1.svg" target="_blank">
-        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-msc-en-lua-1.svg" 
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-msc-en-lua-1.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-msc-en-lua-1.svg" 
              width="130" 
-             alt="Cover of ulisboa-ist-msc-en-lua-1" /></kbd>
+             alt="Cover of nova-ensp-msc-en-lua-1" /></kbd>
       </a>
     </td>
     <td align="center">
-      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-msc-en-lua-2.svg" target="_blank">
-        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-msc-en-lua-2.svg" 
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-msc-en-lua-2.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-msc-en-lua-2.svg" 
              width="130" 
-             alt="Cover of ulisboa-ist-msc-en-lua-2" /></kbd>
+             alt="Cover of nova-ensp-msc-en-lua-2" /></kbd>
       </a>
     </td>
   </tr>
   <tr>
     <td colspan="2">
-      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-msc-en-lua-S.svg" target="_blank">
-        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/ulisboa-ist-msc-en-lua-S.svg" 
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-msc-en-lua-S.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-ensp-msc-en-lua-S.svg" 
              width="400" 
-             alt="Cover of ulisboa-ist-msc-en-lua-S" /></kbd>
+             alt="Cover of nova-ensp-msc-en-lua-S" /></kbd>
       </a>
     </td>
   </tr>
