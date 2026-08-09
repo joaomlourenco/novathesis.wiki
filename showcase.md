@@ -4,7 +4,7 @@
 
 <table border="1" style="border-collapse: collapse; text-align: center;">
   <tr>
-    <td colspan="3">Phd Dissertation</td>
+    <td colspan="3" align="center"><h3>Phd Dissertation<h3/></td>
   </tr>
   <tr>
     <td>
