@@ -82,7 +82,7 @@
 
 <table border="1" style="border-collapse: collapse; text-align: center;">
   <tr>
-    <td colspan="3" align="center"><b>MSc Thesis<b/></td>
+    <td colspan="3" align="center"><b>MSc in Computational Biology and Bioinformatics<b/></td>
   </tr>
   <tr>
     <td>
