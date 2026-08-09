@@ -87,7 +87,7 @@
   <tr>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-1.svg" target="_blank">
-        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-cbbi-en-lua-1.svg" 
+        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-1.svg" 
              width="130" 
              alt="Cover of nova-fct-msc-en-lua-1" />
       </a>
@@ -117,6 +117,8 @@
     </td>
   </tr>
 </table>
+
+
 
 
 ### Universidade Nova de Lisboa — Faculdade de Ciências e Tecnologia (NOVA FCT)
