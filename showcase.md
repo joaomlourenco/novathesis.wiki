@@ -19,8 +19,8 @@
       </a>
     </td>
     <td>
-      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-n.svg" target="_blank">
-        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-n.svg" 
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-N.svg" target="_blank">
+        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-N.svg" 
              width="130" 
              alt="Cover of nova-fct-phd-en-lua-n" />
       </a>
