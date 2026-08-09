@@ -7,21 +7,21 @@
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-1.svg" target="_blank">
         <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-1.svg" 
-             height="200" 
+             width="130" 
              alt="Cover of nova-fct-phd-en-lua-1" />
       </a>
     </td>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-2.svg" target="_blank">
         <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-2.svg" 
-             height="200" 
+             width="130" 
              alt="Cover of nova-fct-phd-en-lua-2" />
       </a>
     </td>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-n.svg" target="_blank">
         <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-n.svg" 
-             height="200" 
+             width="130" 
              alt="Cover of nova-fct-phd-en-lua-n" />
       </a>
     </td>
@@ -30,7 +30,7 @@
     <td colspan="3">
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-S.svg" target="_blank">
         <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-S.svg" 
-             height="200" 
+             width="400" 
              alt="Cover of nova-fct-phd-en-lua-S" />
       </a>
     </td>
