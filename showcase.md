@@ -1,3 +1,153 @@
+# NOVAthesis Cover Showcase
+
+### Universidade Nova de Lisboa — Faculdade de Ciências e Tecnologia (NOVA FCT)
+
+<table border="1" style="border-collapse: collapse; text-align: center;">
+  <tr>
+    <td colspan="3" align="center"><b>Phd Dissertation<b/></td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-N.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-N.svg" 
+             width="130" 
+             alt="Cover of nova-fct-phd-en-lua-N" /></kbd>
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-1.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-1.svg" 
+             width="130" 
+             alt="Cover of nova-fct-phd-en-lua-1" /></kbd>
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-2.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-2.svg" 
+             width="130" 
+             alt="Cover of nova-fct-phd-en-lua-2" /></kbd>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-S.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-S.svg" 
+             width="400" 
+             alt="Cover of nova-fct-phd-en-lua-S" /></kbd>
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+<table border="1" style="border-collapse: collapse; text-align: center;">
+  <tr>
+    <td colspan="3" align="center"><b>MSc Thesis<b/></td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-N.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-N.svg" 
+             width="130" 
+             alt="Cover of nova-fct-msc-en-lua-N" /></kbd>
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-1.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-1.svg" 
+             width="130" 
+             alt="Cover of nova-fct-msc-en-lua-1" /></kbd>
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-2.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-2.svg" 
+             width="130" 
+             alt="Cover of nova-fct-msc-en-lua-2" /></kbd>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-S.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-S.svg" 
+             width="400" 
+             alt="Cover of nova-fct-msc-en-lua-S" /></kbd>
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+<table border="1" style="border-collapse: collapse; text-align: center;">
+  <tr>
+    <td colspan="3" align="center"><b>MSc in Computational Biology and Bioinformatics<b/></td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-N.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-N.svg" 
+             width="130" 
+             alt="Cover of nova-fct-cbbi-msc-en-lua-n" /></kbd>
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-1.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-1.svg" 
+             width="130" 
+             alt="Cover of nova-fct-cbbi-msc-en-lua-1" /></kbd>
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-2.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-2.svg" 
+             width="130" 
+             alt="Cover of nova-fct-cbbi-msc-en-lua-2" /></kbd>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-S.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-S.svg" 
+             width="400" 
+             alt="Cover of nova-fct-cbbi-msc-en-lua-S" /></kbd>
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+<table border="1" style="border-collapse: collapse; text-align: center;">
+  <tr>
+    <td colspan="3" align="center"><b>BSc in Computer Science — ADC<b/></td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-bsc-en-lua-N.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-bsc-en-lua-N.svg" 
+             width="130" 
+             alt="Cover of nova-fct-di-adc-bsc-en-lua-n" /></kbd>
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-bsc-en-lua-1.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-bsc-en-lua-1.svg" 
+             width="130" 
+             alt="Cover of nova-fct-di-adc-bsc-en-lua-1" /></kbd>
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-bsc-en-lua-2.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-bsc-en-lua-2.svg" 
+             width="130" 
+             alt="Cover of nova-fct-di-adc-bsc-en-lua-2" /></kbd>
+      </a>
+    </td>
+  </tr>
+</table>
+
 ### Universidade Nova de Lisboa — Faculdade de Ciências Sociais e Humanas (NOVA FCSH)
 
 <table border="1" style="border-collapse: collapse; text-align: center;">
