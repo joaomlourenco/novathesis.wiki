@@ -39,7 +39,8 @@
     </td>
   </tr>
 </table>
-&nbsp;
+
+
 <table border="1" style="border-collapse: collapse; text-align: center;">
   <tr>
     <td colspan="3" align="center"><b>MSc Thesis<b/></td>
@@ -70,6 +71,45 @@
   <tr>
     <td colspan="3">
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-S.svg" target="_blank">
+        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-S.svg" 
+             width="400" 
+             alt="Cover of nova-fct-msc-en-lua-S" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+<table border="1" style="border-collapse: collapse; text-align: center;">
+  <tr>
+    <td colspan="3" align="center"><b>MSc Thesis<b/></td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-1.svg" target="_blank">
+        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-1.svg" 
+             width="130" 
+             alt="Cover of nova-fct-msc-en-lua-1" />
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-2.svg" target="_blank">
+        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-2.svg" 
+             width="130" 
+             alt="Cover of nova-fct-msc-en-lua-2" />
+      </a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-N.svg" target="_blank">
+        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-N.svg" 
+             width="130" 
+             alt="Cover of nova-fct-msc-en-lua-n" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-S.svg" target="_blank">
         <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-S.svg" 
              width="400" 
              alt="Cover of nova-fct-msc-en-lua-S" />
