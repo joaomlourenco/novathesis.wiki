@@ -146,15 +146,6 @@
       </a>
     </td>
   </tr>
-  <tr>
-    <td colspan="3">
-      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-bsc-en-lua-S.svg" target="_blank">
-        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-di-adc-bsc-en-lua-S.svg" 
-             width="400" 
-             alt="Cover of nova-fct-di-adc-bsc-en-lua-S" /></kbd>
-      </a>
-    </td>
-  </tr>
 </table>
 
  
