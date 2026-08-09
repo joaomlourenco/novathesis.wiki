@@ -39,8 +39,7 @@
     </td>
   </tr>
 </table>
-
-
+&nbsp;
 <table border="1" style="border-collapse: collapse; text-align: center;">
   <tr>
     <td colspan="3" align="center"><b>MSc Thesis<b/></td>
