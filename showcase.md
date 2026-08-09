@@ -110,9 +110,9 @@
   <tr>
     <td colspan="3">
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-S.svg" target="_blank">
-        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-S.svg" 
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-S.svg" 
              width="400" 
-             alt="Cover of nova-fct-msc-en-lua-S" />
+             alt="Cover of nova-fct-msc-en-lua-S" /></kbd>
       </a>
     </td>
   </tr>
