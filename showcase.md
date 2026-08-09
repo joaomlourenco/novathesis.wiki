@@ -4,6 +4,9 @@
 
 <table border="1" style="border-collapse: collapse; text-align: center;">
   <tr>
+    <td colspan="3">Phd Dissertation</td>
+  </tr>
+  <tr>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-1.svg" target="_blank">
         <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-phd-en-lua-1.svg" 
@@ -24,9 +27,6 @@
              width="130" 
              alt="Cover of nova-fct-phd-en-lua-n" />
       </a>
-    </td>
-    <td rowsapn="2">
-        PhD Dissertation
     </td>
   </tr>
   <tr>
