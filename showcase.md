@@ -87,21 +87,21 @@
   <tr>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-1.svg" target="_blank">
-        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-1.svg" 
+        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-cbbi-en-lua-1.svg" 
              width="130" 
              alt="Cover of nova-fct-msc-en-lua-1" />
       </a>
     </td>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-2.svg" target="_blank">
-        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-2.svg" 
+        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-2.svg" 
              width="130" 
              alt="Cover of nova-fct-msc-en-lua-2" />
       </a>
     </td>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-N.svg" target="_blank">
-        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-N.svg" 
+        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-N.svg" 
              width="130" 
              alt="Cover of nova-fct-msc-en-lua-n" />
       </a>
@@ -110,7 +110,7 @@
   <tr>
     <td colspan="3">
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-S.svg" target="_blank">
-        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-msc-en-lua-S.svg" 
+        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-S.svg" 
              width="400" 
              alt="Cover of nova-fct-msc-en-lua-S" />
       </a>
