@@ -204,10 +204,11 @@
 
 <table border="1" style="border-collapse: collapse; text-align: center;">
   <tr>
-    <td colspan="2" align="center"><b>Phd Dissertation<b/></td>
+    <td colspan="4" align="center"><b>Phd Dissertation<b/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><i>Gray</i></td>
+    <td colspan="2" align="center"><i>Green</i></td>
   </tr>
   <tr>
     <td>
@@ -226,18 +227,6 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2">
-      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-itqb-gray-phd-en-lua-S.svg" target="_blank">
-        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-itqb-gray-phd-en-lua-S.svg" 
-             width="400" 
-             alt="Cover of nova-itqb-gray-phd-en-lua-S" /></kbd>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><i>Green</i></td>
-  </tr>
-  <tr>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-itqb-green-phd-en-lua-N.svg" target="_blank">
         <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-itqb-green-phd-en-lua-N.svg" 
@@ -253,7 +242,15 @@
       </a>
     </td>
   </tr>
+
   <tr>
+    <td colspan="2">
+      <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-itqb-gray-phd-en-lua-S.svg" target="_blank">
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-itqb-gray-phd-en-lua-S.svg" 
+             width="400" 
+             alt="Cover of nova-itqb-gray-phd-en-lua-S" /></kbd>
+      </a>
+    </td>
     <td colspan="2">
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-itqb-green-phd-en-lua-S.svg" target="_blank">
         <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-itqb-green-phd-en-lua-S.svg" 
