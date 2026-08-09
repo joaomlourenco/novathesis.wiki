@@ -225,8 +225,6 @@
              alt="Cover of nova-itqb-gray-phd-en-lua-1" /></kbd>
       </a>
     </td>
-  </tr>
-  <tr>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-itqb-green-phd-en-lua-N.svg" target="_blank">
         <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-itqb-green-phd-en-lua-N.svg" 
