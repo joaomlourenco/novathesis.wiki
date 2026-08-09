@@ -25,6 +25,9 @@
              alt="Cover of nova-fct-phd-en-lua-n" />
       </a>
     </td>
+    <td rowsapn="2">
+        PhD Dissertation
+    </td>
   </tr>
   <tr>
     <td colspan="3">
@@ -36,6 +39,8 @@
     </td>
   </tr>
 </table>
+
+
 <table border="1" style="border-collapse: collapse; text-align: center;">
   <tr>
     <td>
@@ -59,8 +64,8 @@
              alt="Cover of nova-fct-msc-en-lua-n" />
       </a>
     </td>
-    <td>
-        PhD Dissertation
+    <td rowsapn="2">
+        MSc Theis
     </td>
   </tr>
   <tr>
