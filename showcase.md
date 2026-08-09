@@ -87,23 +87,23 @@
   <tr>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-N.svg" target="_blank">
-        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-N.svg" 
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-N.svg" 
              width="130" 
-             alt="Cover of nova-fct-cbbi-msc-en-lua-n" />
+             alt="Cover of nova-fct-cbbi-msc-en-lua-n" /></kbd>
       </a>
     </td>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-1.svg" target="_blank">
-        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-1.svg" 
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-1.svg" 
              width="130" 
-             alt="Cover of nova-fct-cbbi-msc-en-lua-1" />
+             alt="Cover of nova-fct-cbbi-msc-en-lua-1" /></kbd>
       </a>
     </td>
     <td>
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-2.svg" target="_blank">
-        <img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-2.svg" 
+        <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/nova-fct-cbbi-msc-en-lua-2.svg" 
              width="130" 
-             alt="Cover of nova-fct-cbbi-msc-en-lua-2" />
+             alt="Cover of nova-fct-cbbi-msc-en-lua-2" /></kbd>
       </a>
     </td>
   </tr>
