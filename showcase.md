@@ -660,14 +660,14 @@
     <td align="center">
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/uminho-eeg-phd-en-lua-1.svg" target="_blank">
         <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/uminho-eeg-phd-en-lua-1.svg" 
-             width="130" 
+             width="190" 
              alt="Cover of uminho-eeg-phd-en-lua-1" /></kbd>
       </a>
     </td>
     <td align="center">
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/uminho-eeg-phd-en-lua-2.svg" target="_blank">
         <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/uminho-eeg-phd-en-lua-2.svg" 
-             width="130" 
+             width="190" 
              alt="Cover of uminho-eeg-phd-en-lua-2" /></kbd>
       </a>
     </td>
@@ -682,14 +682,14 @@
     <td align="center">
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/uminho-eeg-msc-en-lua-1.svg" target="_blank">
         <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/uminho-eeg-msc-en-lua-1.svg" 
-             width="130" 
+             width="190" 
              alt="Cover of uminho-eeg-msc-en-lua-1" /></kbd>
       </a>
     </td>
     <td align="center">
       <a href="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/uminho-eeg-msc-en-lua-2.svg" target="_blank">
         <kbd><img src="https://raw.githubusercontent.com/joaomlourenco/novathesis/gh-pages/Showcase/Covers/SVG/uminho-eeg-msc-en-lua-2.svg" 
-             width="130" 
+             width="190" 
              alt="Cover of uminho-eeg-msc-en-lua-2" /></kbd>
       </a>
     </td>
