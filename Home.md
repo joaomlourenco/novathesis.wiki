@@ -38,7 +38,7 @@ assumes the **nova**thesis template, but most of the advice generalises to any s
 * Bibliography: [cleaning it up](cleaning-the-bibliography) after Mendeley or Zotero, [one per chapter](Print-a-list-of-Bibliographic-References-per-Chapter)
 * Glossaries: [grouping acronyms by first letter](glossaries-grouping-by-first-letter), [adding more lists](Adding-more-Glossaries-or-Lists-of-Something)
 * Typesetting: [code listings](code-listings), [widows and orphans](widows-and-orphans), [renaming labels](babel-renaming), [Portuguese hyphenation](hyphenation-pt)
-* Fonts: [using Arial, Calibri, Verdana and friends](using-the-arial-font)
+* [Fonts](using-the-arial-font) — choosing one, and installing it when it is not automatic
 * [Interesting packages](interesting-packages) already included in the template
 * Automation: [GitHub Actions](tips-and-tricks-github-actions), [`clean-all-except.sh`](scripts-clean-all-except)
 

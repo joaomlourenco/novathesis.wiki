@@ -40,7 +40,7 @@
 * [Widows and orphans](widows-and-orphans)
 * [Renaming labels](babel-renaming)
 * [Portuguese hyphenation](hyphenation-pt)
-* [Professional fonts](using-the-arial-font)
+* [Fonts](using-the-arial-font)
 * [Interesting packages](interesting-packages)
 
 **Automation**
