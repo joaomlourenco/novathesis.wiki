@@ -1,74 +1,67 @@
 # Lots of Acronyms? How to group them by first letter?
 
-_Thanks to André Rodrigues for these instructions
-https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/novathesis/TQnZpeqgHrQ/JUxkPouMBwAJ_
-
-***
-
 #### Works with:
 
-* Version 4.x?? (please confirm!)
-* Version 5.x?? (please confirm!)
+* novathesis 8.1.0 and later
 
 ***
 
-Past the following code in the template (I pasted it in the section "Customisation of some packages":
+Since version 8.0, glossaries (the main glossary, acronyms, and symbols) are read from `.bib`
+files by **`bib2gls`**, which already sorts and groups every entry alphabetically by first
+letter as part of the build — there is no manual setup for that part. What was missing was a
+way to *show* the group headings ("A", "B", "C", …) before each group, which is now a single
+option.
 
-    \makenoidxglossaries
-    \makeatletter
-    \begingroup%
-      \catcode0=12 %
-      \gdef\chrdef#1#2{%
-        \begingroup%
-          \lccode0=\numexpr(#2)\relax%
-        \lowercase{\endgroup%
-          \def#1{^^@}%
-        }%
-      }%
-    \endgroup
-    \def\@gls@getgrouptitle#1#2{%
-      \DTLifint {#1}{%
-        \chrdef\@tmp@char{#1}%
-      }{%
-        \def\@tmp@char{#1}%
-      }%
-      \ifcsundef {\@tmp@char groupname}{%
-        \def #2{\@tmp@char}%
-      }{%
-        \letcs #2{\@tmp@char groupname}%
-      }%
-    }
-    \makeatother
-    \newcommand{\Agroupname}{Name group A}
-    \newcommand{\Bgroupname}{Name group B}
-    \newcommand{\Dgroupname}{Name group C}
-    \newcommand{\Dgroupname}{Name group D}
-    \newcommand{\Egroupname}{Name group E}
-    etc...
+## Showing the letter headings
 
-The need for this code appears to be due to the use of \printnoidxglossaries in the template.
-Source: http://tex.stackexchange.com/questions/296197/change-group-names-when-using-noidxglossaries
+By default, no heading is printed before each letter group — the entries are still sorted and
+grouped, the headings are just hidden. Opt in per glossary type in
+`0-Config/1_novathesis.tex`:
 
-In the 'acronyms.tex' file, the entries must follow this type 
+```latex
+\ntsetup{glossaries/groupheadings={acronym,symbols}}
+```
 
-    \newacronym[sort=Aabc]{ABC}{ABC}{Definition}
+Valid type names are `glossary`, `acronym`, `symbols`, or any custom type you registered with
+`\ntaddfile{glossaries}[<type>]{...}` (see
+[Adding more Glossaries or Lists of Something](Adding-more-Glossaries-or-Lists-of-Something)).
 
-Or this one for mathematical symbols:
+More than one type needs the extra pair of braces shown above, to protect the comma from
+`\ntsetup`'s own top-level comma splitting. A single type does not need it:
 
-    \newacronym[sort=Aalpha]{alpha}{{$\alpha$}}{Definition}
+```latex
+\ntsetup{glossaries/groupheadings=acronym}
+```
 
-The first character after 'sort=' defines which group the symbol belongs too: 'A' means the symbols belong to 'Name group A' defined above.
+## Forcing the right sort order
 
-The glossary style must be one that includes groups:
+You don't need any special syntax to put an entry in a specific letter group — bib2gls derives
+the group from the entry's own `sort` key (or, if that's absent, from its `name`). Give an
+entry an explicit `sort` key whenever its `name` is something other than plain text (math
+markup, a command, an image, …), otherwise bib2gls sorts on the literal markup and the order
+means nothing to a reader. This is why `1-FrontMatter/symbols.bib` looks like this:
 
-    \setglossarystyle{alttreegroup}
+```bibtex
+@symbol{alpha,
+  name = {\ensuremath{\alpha}},
+  sort = {alpha},
+  description = {the significance level},
+  type = {symbols}
+}
+```
 
-or
+Without `sort = {alpha}`, this entry would sort (and group) on `\ensuremath{\alpha}` — its
+literal LaTeX source — instead of landing under "A" where a reader expects a Greek letter
+named "alpha" to be.
 
-    \setglossarystyle{indexgroup} 
+## Renaming a list's title
 
-or
+If you also want to rename the list itself (e.g. "Symbols" → "List of Symbols"), see
+`glossaries/titles` in the manual's "Glossary and Miscellaneous Options" section, or
+[Adding more Glossaries or Lists of Something](Adding-more-Glossaries-or-Lists-of-Something).
 
-    \setglossarystyle{listgroup}
+***
 
-(this command can be added to the acronyms file or to the template file)
+*This page previously described a manual `\chrdef`/`\gdef` hack built around
+`\printnoidxglossaries` and MakeIndex-style groups (novathesis 4.x/5.x). That entire mechanism
+was replaced when glossaries moved to `bib2gls` in version 8.0, and no longer applies.*
