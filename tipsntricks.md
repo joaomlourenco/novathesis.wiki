@@ -22,4 +22,4 @@ configuring the template, see [novathesis.org](https://novathesis.org).
 * [Automate PDF compilation with GitHub Actions](tips-and-tricks-github-actions) — build the
   thesis on every push and attach the PDF to a release
 * **Version Control (Git)** — stop saving files as `thesis_final_v3_really_final.tex`
-* [`clean-all-except.sh`](scripts-clean-all-except) — remove the auxiliary files a build leaves behind
+* [`clean-all-except.sh`](scripts-clean-all-except) — strip out the schools and languages you are not using
