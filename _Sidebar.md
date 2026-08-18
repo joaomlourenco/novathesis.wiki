@@ -21,6 +21,9 @@
 * [TextMate](text-editor-textnate)
 * [WinEdt](text-editor-winedt)
 
+**Planning**
+* [MSc Plan Roadmap](https://github.com/joaomlourenco/msc-thesis-plan-roadmap)
+
 **Using the template**
 * [Customizing the template](Customizing-the-template)
 * [Submission checklist](Checklist-for-delivering-the-final-document)

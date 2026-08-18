@@ -16,6 +16,16 @@ troubleshooting and recipes. It is open to anyone — please edit at will.
 * [Installing LaTeX](Installing-Latex) on your computer
 * [Text editors](recommendations-text-editors) that work well with LaTeX — [VS Code](text-editor-vsc), [TeXstudio](text-editor-texstudio), [TextMate](text-editor-textnate), [WinEdt](text-editor-winedt)
 
+## Before the thesis: the MSc Plan
+The dissertation starts with the **MSc Plan** — a 12 ECTS preparation phase with its own document,
+its own committee and a hard page limit.
+
+**[MSc Thesis Plan Roadmap](https://github.com/joaomlourenco/msc-thesis-plan-roadmap)** is a
+step-by-step guide to that milestone: what the committee expects of you, how to structure the
+document, how to build a credible work plan, and the AI disclosure statement that NOVA FCT requires
+in both the plan and the final thesis. It is written for Computer Science students at NOVA FCT and
+assumes the **nova**thesis template, but most of the advice generalises to any school.
+
 ## Writing your thesis
 * [Customizing the template](Customizing-the-template) — beyond what [Docs](https://novathesis.org/en/docs.html) covers
 * [Submission checklist](Checklist-for-delivering-the-final-document) — before you hand it in
