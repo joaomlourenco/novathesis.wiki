@@ -17,8 +17,9 @@ troubleshooting and recipes. It is open to anyone — please edit at will.
 * [Text editors](recommendations-text-editors) that work well with LaTeX — [VS Code](text-editor-vsc), [TeXstudio](text-editor-texstudio), [TextMate](text-editor-textnate), [WinEdt](text-editor-winedt)
 
 ## Before the thesis: the MSc Plan
-The dissertation starts with the **MSc Plan** — a 12 ECTS preparation phase with its own document,
-its own committee and a hard page limit.
+At many schools the dissertation begins with a preparation phase — often called the **MSc Plan** —
+with its own document, its own committee and its own page limit. At NOVA FCT the MSc Plan is
+assigned 12 ECTS. Check your school's regulations for what applies to you.
 
 **[MSc Thesis Plan Roadmap](https://github.com/joaomlourenco/msc-thesis-plan-roadmap)** is a
 step-by-step guide to that milestone: what the committee expects of you, how to structure the
