@@ -70,18 +70,18 @@ Now that you're set, you'll need an editor. Some people prefer to type their doc
 
 Google is your friend.  Ask google about the current trends on latex editors… but if you're lazy, check [Wikipedia list of TeX editors](https://en.wikipedia.org/wiki/Comparison_of_TeX_editors).
 
-### Get the `NOVAthesis` template up and running
+### Get the **nova**thesis template up and running
 
 This is fairly simple.  Again you may choose to run it locally in your own computer, or remotely as a web/cloud service.
 
-#### Using the NOVAthesis template in a remote/cloud LaTeX web service
+#### Using the **nova**thesis template in a remote/cloud LaTeX web service
 
 This instructions are for [Overleaf](https://www.overleaf.com?r=f5160636&rm=d&rs=b).  You'll have to adapt to other services…
 1. Create an account in [Overleaf](https://www.overleaf.com?r=f5160636&rm=d&rs=b) if you don't have one yet.
 2. Open the NoVathesis template page at https://pt.overleaf.com/latex/templates/new-university-of-lisbon-universidade-nova-de-lisboa-slash-unl-thesis-template/fwbztcrptjmg
 3. Select the _Open as Template_ button and start working.  **PLEASE NOTE** that currently (Jan 2021) the Overleaf version of the template (v4.x) is deprecated in favor of the version in GitHub (v5.x).
 
-#### Using the NOVAthesis template with a local installation of LaTeX
+#### Using the **nova**thesis template with a local installation of LaTeX
 
 Having a LaTeX distribution installed in your system, you just have to open and build the main text file (`template.tex` by default). If you are using some kind of editor with a GUI, such as TeXstudio, you may need to set the file as _master_ or _root_. Usually this type of editors list the files within the folder of the project. This option usually presents itself when right-clicking in a given file.
 

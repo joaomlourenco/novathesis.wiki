@@ -23,7 +23,7 @@ The template requires `geometry` v5.0 (2010) or later. If you see this error, yo
 
 ### Cleaning up Mendeley/Zotero exports
 
-Exported `.bib` files often contain "junk" fields (like `abstract` or `file`) that break compilation. See our guide on [Cleaning the Bibliography](https://www.google.com/search?q=cleaning-the-bibliography) for scripts to automate this.
+Exported `.bib` files often contain "junk" fields (like `abstract` or `file`) that break compilation. See our guide on [Cleaning the Bibliography](cleaning-the-bibliography) for scripts to automate this.
 
 ### Still stuck?
 

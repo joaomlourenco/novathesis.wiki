@@ -1,4 +1,4 @@
-# NOVAthesis and Linux
+# **nova**thesis and Linux
 
 ## Update your TeX-Live distribution
 
@@ -33,9 +33,9 @@ sudo fc-cache -svf
 
 # Arch Linux
 
-As Arch Linux is a bleeding-edge distribution, the packages from the official repositories are generally very up-to-date and can be used with NOVAthesis without the need to download from other sources. It's highly recommended you check out the [TeX-Live documentation on ArchWiki](https://wiki.archlinux.org/title/TeX_Live).
+As Arch Linux is a bleeding-edge distribution, the packages from the official repositories are generally very up-to-date and can be used with **nova**thesis without the need to download from other sources. It's highly recommended you check out the [TeX-Live documentation on ArchWiki](https://wiki.archlinux.org/title/TeX_Live).
 
-In order to setup your environment, use pacman to install the [`texlive-most`](https://archlinux.org/groups/x86_64/texlive-most/) package group as it includes the main TeX-Live software as well as plenty of useful LaTeX packages. Also install [`biber`](https://archlinux.org/packages/community/any/biber/) as it is the default bibliography package used by NOVAthesis.
+In order to setup your environment, use pacman to install the [`texlive-most`](https://archlinux.org/groups/x86_64/texlive-most/) package group as it includes the main TeX-Live software as well as plenty of useful LaTeX packages. Also install [`biber`](https://archlinux.org/packages/community/any/biber/) as it is the default bibliography package used by **nova**thesis.
 
 After having set up the environment, you may want to install a [LaTeX editor](https://wiki.archlinux.org/title/List_of_applications/Documents#TeX_editors).
 

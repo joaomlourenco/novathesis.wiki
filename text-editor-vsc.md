@@ -60,6 +60,6 @@ You no longer need an external PDF reader like Adobe or Sumatra.
 Standard VS Code still lacks a native LaTeX-aware spell checker. For a professional setup, use:
 
 1. **[Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker):** Great for basic typos. It ignores LaTeX commands so it won't flag `\section` as an error.
-2. **[LTeX](https://www.google.com/search?q=https://marketplace.visualstudio.com/items%3FitemName%3Dvalentjn.vscode-ltex):** (Highly Recommended) This provides **Grammarly-style** checks using LanguageTool. It understands LaTeX syntax and checks for grammar, style, and spelling across multiple languages.
+2. **[LTeX](https://marketplace.visualstudio.com/items?itemName=valentjn.vscode-ltex):** (Highly Recommended) This provides **Grammarly-style** checks using LanguageTool. It understands LaTeX syntax and checks for grammar, style, and spelling across multiple languages.
 
 > **Pro Tip:** If your project is large, create a `.vscode/settings.json` file in your folder to define specific build recipes (like using `XeLaTeX` or `LuaLaTeX`) that are unique to that project.

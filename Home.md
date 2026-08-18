@@ -1,42 +1,44 @@
-# Welcome to the NOVAthesis wiki!
-This wiki is open to anyone willing to contribute with suggestions and recommendations to other users of the _**novathesis**_ package. Please don't be shy and edit at your free will!
+# **nova**thesis wiki
 
-## Where to go?
-* Getting started with LaTeX
-  * [Getting Started with LaTeX](Getting-started), if you are a newcomer, and you think LaTeX is a type of rubber, spelled in a funny way. :smile:
-  * [Learning LaTeX](learning-latex)
-  * [Installing LaTeX](installing-latex) in your computer.
-  * Recommendations for LaTeX-aware [Text Editors](recommendations-text-editors)
+This wiki is the community layer of the **nova**thesis template: editor setup, per-school notes,
+troubleshooting and recipes. It is open to anyone — please edit at will.
 
-* Using the NOVAthesis template to write your thesis / dissertations
-  * [Customizing the template](Customizing-the-template).
-  * [Checklist](Checklist-for-delivering-the-final-document) for delivering the final document
-  * [FAQ](FAQ) — Intentional “How-to” questions regarding document styling and configuration.
-  * [Troubleshoot](Troubleshoot) — Fixing errors, warnings, and unexpected visual artifacts.
-  * [Tips & Tricks](tipsntricks) — Advanced workflows, automation, and professional typesetting.
+**The template's own documentation lives at [novathesis.org](https://novathesis.org):**
+[Get started](https://novathesis.org/en/start.html) ·
+[Find your school](https://novathesis.org/en/schools.html) ·
+[Showcase](https://novathesis.org/en/showcase.html) ·
+[Docs](https://novathesis.org/en/docs.html) ·
+[Support](https://novathesis.org/en/support.html)
 
-* Specialized recommendations for…
-  * [Interesting packages](interesting-packages).
-  * Using non-standard LateX Fonts, like [Arial](using-the-arial-font), [Calibri](using-the-arial-font), [Verdana](using-the-arial-font), etc.
-  * Customization for particular [Universities/Schools](Specific-instructions-for-Universities-and-Schools)
-  * Customization for particular [Operating Systems](recommendations-operating-systems)
-  * Customization for particular [Research Areas](recommendations-research-areas)
+## New to LaTeX?
+* [Getting started with LaTeX](Getting-started) — if you think LaTeX is a type of rubber, spelled in a funny way :smile:
+* [Learning LaTeX](Learning-LaTeX) — books, tutorials and videos
+* [Installing LaTeX](Installing-Latex) on your computer
+* [Text editors](recommendations-text-editors) that work well with LaTeX — [VS Code](text-editor-vsc), [TeXstudio](text-editor-texstudio), [TextMate](text-editor-textnate), [WinEdt](text-editor-winedt)
 
-* Useful (bash/perl/…) scripts
-  * [`clean-all-except.sh`](scripts-clean-all-except) — cleans extra/unnecessary files.
+## Writing your thesis
+* [Customizing the template](Customizing-the-template) — beyond what [Docs](https://novathesis.org/en/docs.html) covers
+* [Submission checklist](Checklist-for-delivering-the-final-document) — before you hand it in
+* [FAQ](FAQ) — how-to questions about styling and configuration
+* [Troubleshoot](Troubleshoot) — errors, warnings and unexpected visual artefacts
+* [Tips and tricks](tipsntricks) — advanced workflows, automation and typesetting
 
- 
+## Recipes
+* Bibliography: [cleaning it up](cleaning-the-bibliography) after Mendeley or Zotero, [one per chapter](Print-a-list-of-Bibliographic-References-per-Chapter)
+* Glossaries: [grouping acronyms by first letter](glossaries-grouping-by-first-letter), [adding more lists](Adding-more-Glossaries-or-Lists-of-Something)
+* Typesetting: [code listings](code-listings), [widows and orphans](widows-and-orphans), [renaming labels](babel-renaming), [Portuguese hyphenation](hyphenation-pt)
+* Fonts: [using Arial, Calibri, Verdana and friends](using-the-arial-font)
+* [Interesting packages](interesting-packages) already included in the template
+* Automation: [GitHub Actions](tips-and-tricks-github-actions), [`clean-all-except.sh`](scripts-clean-all-except)
 
-## Warning
-Please notice that the NOVAthesis template uses `biber` (and not `bibtex`) as the backend bibliography processor. 
-* If you use `latexmk` in the terminal, it will just work.  
-* If you compile your LaTeX source within a Text Editor (e.g., TexStudio, TextMaker, etc) you must open the _Editor Preferences_ and change something somewhere (depends on the Editor) to use `biber` instead of `bibtex`. Even better if you can make it work with `latexmk`.  Follow the recommendations for specific [Text Editors](recommendations-text-editors).
+## Per school, per system
+* [Universities and schools](Specific-instructions-for-Universities-and-Schools) — and [Universidade do Minho](Uminho-Configuration) in detail
+* [Using Linux](Using-Linux)
 
-
-## Showcase
-— Please visit the [showcase page](showcase)
-
-
+## Bibliography engine
+The template uses `biber` (not `bibtex`) and `bib2gls` for glossaries, which needs a Java runtime.
+`latexmk` and `make` handle both for you. If you compile from inside an editor, you must tell it to
+use `biber` — see the [text editor](recommendations-text-editors) pages.
 
 ## Donators
 

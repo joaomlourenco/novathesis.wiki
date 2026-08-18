@@ -1,7 +1,25 @@
-## File 3: Tips and Tricks
+# Tips and Tricks
 
-*Focus: Advanced workflows, automation, and professional typesetting.*
+Advanced workflows, automation and professional typesetting. For getting started and for
+configuring the template, see [novathesis.org](https://novathesis.org).
 
-* **[Widows and Orphans](https://www.google.com/search?q=widows-and-orphans)** — Learn how to use the `nowidow` package or adjust `\penalty` settings to prevent single lines of text from being stranded at the top or bottom of pages.
-* **[Version Control (Git)](https://www.google.com/search?q=tips-and-tricks-versioning)** — Stop saving files as `thesis_v1_final_REALLYfinal.tex`. Learn how to use Git to manage changes, roll back mistakes, and keep a clean history.
-* **[GitHub Actions Automation](https://www.google.com/search?q=tips-and-tricks-github-actions)** — Set up a "Continuous Integration" workflow. Every time you `git push`, GitHub will compile your LaTeX in the cloud and provide a downloadable PDF. This ensures your code always compiles on a "clean" machine.
+## Bibliography
+* [Cleaning up the bibliography](cleaning-the-bibliography) when exported from Mendeley or Zotero
+* [A bibliography per chapter](Print-a-list-of-Bibliographic-References-per-Chapter)
+* The [Biblatex Cheat Sheet](http://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf)
+
+## Glossaries and acronyms
+* [Grouping acronyms by the first letter](glossaries-grouping-by-first-letter)
+* [Adding more glossaries or lists of something](Adding-more-Glossaries-or-Lists-of-Something)
+
+## Typesetting
+* [Widows and orphans](widows-and-orphans) — using the `nowidow` package to avoid stray lines
+* [Inserting code listings](code-listings)
+* [Renaming _X_ to _Y_](babel-renaming), e.g. “_List of Symbols_” to “_List of Icons_”
+* [Hyphenation in Portuguese](hyphenation-pt)
+
+## Automation
+* [Automate PDF compilation with GitHub Actions](tips-and-tricks-github-actions) — build the
+  thesis on every push and attach the PDF to a release
+* **Version Control (Git)** — stop saving files as `thesis_final_v3_really_final.tex`
+* [`clean-all-except.sh`](scripts-clean-all-except) — remove the auxiliary files a build leaves behind

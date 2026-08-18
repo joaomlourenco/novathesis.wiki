@@ -12,7 +12,7 @@ Where:
 * `<SOMETHING>` is what you want to rename (see below)
 * `<NEW_VALUE>` is what you want it to be renamed to
 
-Some examples for `<SOMETHING>` (see the file `NOVAthesisFiles/fix-babel.tex` for some examples):
+Some examples for `<SOMETHING>` (see the file `novathesisFiles/fix-babel.tex` for some examples):
 * `\abstractname` — the title for the abstract
 * `\listfigurename` — the title for the list of figures
 * `\listtablename` — the title for the list of tables

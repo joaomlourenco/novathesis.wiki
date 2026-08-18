@@ -12,7 +12,7 @@ Definition of “_Widows and Orphans_” in typesetting, by the [The Chicago Man
 * **Orphan** — A paragraph-opening line that appears by itself at the bottom of a page or column, thus separated from the rest of the text. Mnemonically, an orphan is “alone at the bottom” (of the family tree but, in this case, of the page).
 Alternately, a word, part of a word, or very short line that appears by itself at the end of a paragraph. Mnemonically still “alone at the bottom”, just this time at the bottom of a paragraph. Orphans of this type give the impression of too much white space between paragraphs.
 
-## How to avoid Widows and Orphans in LaTeX and the NOVAthesis template?
+## How to avoid Widows and Orphans in LaTeX and the **nova**thesis template?
 
 In file `Config/5_packahes.tex` add
 ```latex

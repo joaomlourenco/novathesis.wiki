@@ -1,13 +1,13 @@
-# Using Professional Fonts in NOVAthesis
+# Using Professional Fonts in **nova**thesis
 
-The NOVAthesis template simplifies font management by automatically attempting to download supported fonts (**Arial, Calibri, Futura, NewsGotT, VerdanaPro**). If you use a custom font not on this list, you must provide the files manually.
+The **nova**thesis template simplifies font management by automatically attempting to download supported fonts (**Arial, Calibri, Futura, NewsGotT, VerdanaPro**). If you use a custom font not on this list, you must provide the files manually.
 
 ## Configuring the template to use Calibri: *6 simple steps*
 
-1. **Clean Start:** Download the [NOVAthesis ZIP file](https://github.com/joaomlourenco/novathesis) and compile it **without changes** first to ensure your environment is working.
+1. **Clean Start:** Download the [**nova**thesis ZIP file](https://github.com/joaomlourenco/novathesis) and compile it **without changes** first to ensure your environment is working.
 2. **Switch to LuaLaTeX:** In your editor (VS Code, TeXstudio, or Overleaf), change the LaTeX engine from `pdfLaTeX` to **`LuaLaTeX`**. This is required for modern font handling.
 3. **Download the Font:** If the template does not download it automatically, grab the ZIP from the [extras repository](https://github.com/joaomlourenco/novathesis-extras/raw/refs/heads/main/Fonts/Calibri.zip).
-4. **Place the Files:** * Create a folder named `Fonts` inside `NOVAthesisFiles/FontStyles/`.
+4. **Place the Files:** * Create a folder named `Fonts` inside `novathesisFiles/FontStyles/`.
 * Unzip and move the four `.ttf` files (`Calibri.ttf`, `Calibrib.ttf`, etc.) into that folder.
 * *On Overleaf: Create the folder in the left sidebar and upload the files there.*
 

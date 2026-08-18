@@ -1,6 +1,6 @@
 # Customizing the template
 
-This guide provides instructions on how to customize the NOVAthesis template, categorized by importance. All user customizations should be performed within the files located in the `0-Config/` folder.
+This guide provides instructions on how to customize the **nova**thesis template, categorized by importance. All user customizations should be performed within the files located in the `0-Config/` folder.
 
 ## Mandatory
 These settings are essential for a valid thesis and must be configured.

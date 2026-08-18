@@ -1,6 +1,6 @@
 # _7 Steps_ for configuring UM template
 <img align="right" width="600" alt="image" src="https://user-images.githubusercontent.com/2064643/236212255-c08f3d8e-5d0e-4657-9ee2-f07f9270cbc0.png">
-The NOVAthesis template has support for all the schools of the University of Minho and has all the customization needed for every School. In future editions of this wiki, images will be added for more clarity.
+The **nova**thesis template has support for all the schools of the University of Minho and has all the customization needed for every School. In future editions of this wiki, images will be added for more clarity.
 
 **As a rule of thumb, you first should download the ZIP file and try a first compilation _without changing anything at all_.** Note that, in a local installation, you might have to install extra packages. In Overleaf, you can **just upload the ZIP file** and try the first compilation, just to check if everything is OK.
 
@@ -13,9 +13,9 @@ The NOVAthesis template has support for all the schools of the University of Min
 - `n015003t.ttf` for **NewsGotT Regular**
 - `n015006t.tff` for **NewsGotT Bold**
 
-**Thirdly**, you have to set up the correct folder structure within the template, that is, you have to create the folder `Fonts` under the directory `NOVAthesisFiles/FontStyles/`, i.e., you have to create
+**Thirdly**, you have to set up the correct folder structure within the template, that is, you have to create the folder `Fonts` under the directory `novathesisFiles/FontStyles/`, i.e., you have to create
 ```
- NOVAthesisFiles/FontStyles/Fonts/
+ novathesisFiles/FontStyles/Fonts/
 ```
 Then, **you copy the _TrueType_ (`ttf`) files to the `Fonts` folder**.
 
@@ -60,7 +60,7 @@ The above is the default. The other options are, as described in the [Order RT-3
 # One last remark
 In Overleaf, **Warnings** (in orange) can be ignored. **Underfull** and **Overfull** box warnings (in blue) can also be ignored, but there are some caveats: to put it simply, something in your document crosses the boundaries of a box or has to be stretched too much to fit that box.  Usually can be ignored, if the final result of the document pleases you. Sometimes you have to address the issue like it is something that has stepped out of the margin (something in a typewriter font, like URLs, or too many words with slashes (one/two/three/four) or a table is too big, etc). **BUT DON'T WORRY** they are not errors, it's just a way that TeX has to say that something “doesn't fit nicely”. For more on this, check [Understanding underfull and overfull box warnings](https://www.overleaf.com/learn/how-to/Understanding_underfull_and_overfull_box_warnings) and [Overfull/Underfull \hbox warnings when compiling the document](https://tex.stackexchange.com/questions/69759/overfull-underfull-hbox-warnings-when-compiling-the-document). Also, **as a rule of thumb, you shouldn't try to silence warnings**, because sometimes you have to fix them instead of ignoring them. An example of this is a not found citation from BibLatex - the document compiles without errors, but a warning appears saying that some cite key was not found. The resulting document has question marks (or the key name instead of a number, depending on the citation configuration) on the supposed citation's location. The example warning, that happens with this template:
 
-> You have requested package 'NOVAthesisFiles/glossary-xltabular', but the package provides 'glossary-xltabular'.
+> You have requested package 'novathesisFiles/glossary-xltabular', but the package provides 'glossary-xltabular'.
 
 can be **silenced**. 
 
