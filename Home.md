@@ -73,7 +73,7 @@ Our ❤️ to those who gave something back!
 
 
 
-### Contributors (patches and new features)
+## Contributors (patches and new features)
 
 <a href="https://github.com/joaomlourenco/novathesis/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=joaomlourenco/novathesis" />
