@@ -57,11 +57,11 @@ Our ❤️ to those who gave something back!
 
 ### € Donations
 
-**TOTAL RECEIVED (8 years: 2019–2026)**: 594.05 EUR
+**TOTAL RECEIVED (8 years: 2019–2026)**: 614.05 EUR
 
 | **YEAR** |   **€€** | Donors    |
 |     ---: |     ---: | :---      |
-| 2026 |  30.00| Bolig Paalo, Edoardo De Santis, Yolanda Xavier|
+| 2026 |  50.00| Bolig Paalo, Edoardo De Santis, Rafael Martins ,Yolanda Xavier|
 | 2025 | 20.00 | Renan Ribeiro |
 | 2024 |  20.00 | Inês Martins, Miguel Gomes, Nuno Silva, Sofia Charrua |
 | 2023 |  61.05 | Davide Venturelli, Hélder Costa, João Gomes, Marta Dias, Miguel Matos, Pedro Noronha, Ricardo Ribeiro, Rui Margarido, Sandra Hung, Sílvia Guerra |
