@@ -61,7 +61,7 @@ Our ❤️ to those who gave something back!
 
 | **YEAR** |   **€€** | Donors    |
 |     ---: |     ---: | :---      |
-| 2026 |  50.00| Bolig Paalo, Edoardo De Santis, Rafael Martins ,Yolanda Xavier|
+| 2026 |  50.00| Bolig Paalo, Edoardo De Santis, Rafael Martins, Yolanda Xavier|
 | 2025 | 20.00 | Renan Ribeiro |
 | 2024 |  20.00 | Inês Martins, Miguel Gomes, Nuno Silva, Sofia Charrua |
 | 2023 |  61.05 | Davide Venturelli, Hélder Costa, João Gomes, Marta Dias, Miguel Matos, Pedro Noronha, Ricardo Ribeiro, Rui Margarido, Sandra Hung, Sílvia Guerra |
