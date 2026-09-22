@@ -27,5 +27,4 @@ Exported `.bib` files often contain "junk" fields (like `abstract` or `file`) th
 
 ### Still stuck?
 
-* **Template Specifics:** Visit the [Google Support Group](https://groups.google.com/forum/#!topic/unlthesis/).
-* **General LaTeX Questions:** Join our [Facebook/Community Group](https://www.facebook.com/groups/1592750667656273/).
+Post your question in the [GitHub Discussions page](https://github.com/joaomlourenco/novathesis/discussions) — it helps the next person too. Check the [FAQ](FAQ) first; your issue may already be answered there.
