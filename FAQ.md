@@ -21,7 +21,7 @@ Add this to `0-Config/5_packages.tex`:
 \ntlangsetup*{pt/listfigure=Lista de Figuras}
 ```
 
-The key is the caption macro's name with the trailing `name` dropped: `contents` → `\contentsname`, `listfigure` → `\listfigurename`, `listtable` → `\listtablename`, `bib` → `\bibname`, and so on for any babel caption. This does **not** work for a glossary/acronym/symbols list's own title — see the next question for that.
+The key is the caption macro's name with the trailing `name` dropped: `contents` → `\contentsname`, `listfigure` → `\listfigurename`, `listtable` → `\listtablename`, `annex` → `\annexname`. This does **not** work for the bibliography title (use `\DefineBibliographyStrings{english}{bibliography={References}}`), for the abstract titles (use `\SetBkmString(abstract,en)={Summary}`) or for a glossary/acronym/symbols list's own title — see [Renaming labels](babel-renaming) and the next question.
 
 ### 3. How to rename a glossary/acronym/symbols list's title, or add letter-group headings?
 
